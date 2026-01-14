@@ -1,0 +1,1534 @@
+﻿name,team,position,hand,age,goals,assists,points,points per game,sv%,cap hit,total,term,type
+"Draisaitl, Leon",EDM,C,Left,30,24,40,64,1.39,0,"$14,000,000","$16,500,000",8 yrs,Std (Ext)
+"Matthews, Auston",TOR,C,Left,28,22,15,37,0.95,0,"$13,250,000","$15,200,000",4 yrs,Std (Ext)
+"MacKinnon, Nathan",COL,C,Right,30,36,45,81,1.8,0,"$12,600,000","$16,050,000",8 yrs,Std (Ext)
+"McDavid, Connor",EDM,"C, RW",Left,29,30,50,80,1.74,0,"$12,500,000","$10,000,000",8 yrs,Std (Ext)
+"Rantanen, Mikko",DAL,RW,Left,29,18,44,62,1.38,0,"$12,000,000","$15,000,000",8 yrs,Std (Ext)
+"Marner, Mitch",VGK,RW,Right,28,10,36,46,1.05,0,"$12,000,000","$15,000,000",8 yrs,Std (Ext)
+"Panarin, Artemi",NYR,"RW, LW",Right,34,16,34,50,1.09,0,"$11,642,857","$8,000,000",7 yrs,Std
+"Pettersson, Elias",VAN,C,Left,27,12,15,27,0.73,0,"$11,600,000","$14,500,000",8 yrs,Std (Ext)
+"Karlsson, Erik",PIT,"RD, LD",Right,35,4,29,33,0.75,0,"$11,500,000","$9,000,000",8 yrs,Std (Ext)
+"Shesterkin, Igor",NYR,G,Left,30,0,0,0,0,0.913,"$11,500,000","$15,825,000",8 yrs,Std (Ext)
+"Nylander, William",TOR,"RW, LW",Right,29,16,30,46,1.31,0,"$11,500,000","$13,500,000",8 yrs,Std (Ext)
+"Pastrnak, David",BOS,RW,Right,29,19,36,55,1.34,0,"$11,250,000","$12,500,000",8 yrs,Std (Ext)
+"Doughty, Drew",LAK,RD,Right,36,3,10,13,0.34,0,"$11,000,000","$11,000,000",8 yrs,Std (Ext)
+"Dahlin, Rasmus",BUF,"LD, RD",Left,25,4,26,30,0.75,0,"$11,000,000","$12,000,000",8 yrs,Std (Ext)
+"Price, Carey",SJS,G,Left,38,0,0,0,0,0,"$10,500,000","$7,500,000",8 yrs,Std (Ext)
+"Bouchard, Evan",EDM,RD,Right,26,11,35,46,1,0,"$10,500,000","$12,000,000",4 yrs,Std (Ext)
+"Huberdeau, Jonathan",CGY,"LW, RW",Left,32,8,13,21,0.53,0,"$10,500,000","$10,500,000",8 yrs,Std (Ext)
+"Barkov, Aleksander",FLA,C,Left,30,0,0,0,0,0,"$10,000,000","$11,600,000",8 yrs,Std (Ext)
+"Eichel, Jack",VGK,C,Right,29,16,32,48,1.3,0,"$10,000,000","$10,000,000",8 yrs,Std (Ext)
+"Bobrovsky, Sergei",FLA,G,Left,37,0,1,0,0,0.881,"$10,000,000","$6,000,000",7 yrs,Std
+"Seguin, Tyler",DAL,C,Right,33,7,10,17,0.63,0,"$9,850,000","$7,100,000",8 yrs,Std (Ext)
+"Aho, Sebastian",CAR,C,Left,28,17,28,45,0.98,0,"$9,750,000","$12,000,000",8 yrs,Std (Ext)
+"Werenski, Zach",CBJ,LD,Left,28,16,31,47,1.15,0,"$9,583,333","$9,500,000",6 yrs,Std
+"Fox, Adam",NYR,RD,Right,27,4,24,28,0.93,0,"$9,500,000","$9,500,000",7 yrs,Std (Ext)
+"Ovechkin, Alex",WSH,LW,Right,40,20,20,40,0.87,0,"$9,500,000","$9,000,000",5 yrs,Std (Ext)
+"Vasilevskiy, Andrei",TBL,G,Left,31,0,1,0,0,0.913,"$9,500,000","$9,000,000",8 yrs,Std (Ext)
+"Point, Brayden",TBL,"C, RW",Right,29,11,19,30,0.81,0,"$9,500,000","$12,000,000",8 yrs,Std (Ext)
+"McAvoy, Charlie",BOS,RD,Right,28,2,23,25,0.74,0,"$9,500,000","$11,500,000",8 yrs,Std (Ext)
+"Stone, Mark",VGK,RW,Right,33,15,26,41,1.46,0,"$9,500,000","$8,000,000",8 yrs,Std (Ext)
+"Tkachuk, Matthew",FLA,LW,Left,28,0,0,0,0,0,"$9,500,000","$11,250,000",8 yrs,Std
+"Kucherov, Nikita",TBL,RW,Left,32,23,44,67,1.68,0,"$9,500,000","$8,000,000",8 yrs,Std (Ext)
+"Dobson, Noah",MTL,"RD, LD",Right,26,9,20,29,0.63,0,"$9,500,000","$12,000,000",8 yrs,Std (Ext)
+"Jones, Seth",FLA,"RD, LD",Right,31,6,18,24,0.6,0,"$9,500,000","$10,500,000",8 yrs,Std (Ext)
+"Nurse, Darnell",EDM,"LD, RD",Left,30,6,10,16,0.35,0,"$9,250,000","$10,000,000",8 yrs,Std (Ext)
+"Barzal, Mathew",NYI,"RW, LW, C",Right,28,11,25,36,0.82,0,"$9,150,000","$9,150,000",8 yrs,Std (Ext)
+"Josi, Roman",NSH,"LD, RD",Left,35,6,15,21,0.64,0,"$9,059,000","$8,000,000",8 yrs,Std (Ext)
+"Makar, Cale",COL,RD,Right,27,14,39,53,1.18,0,"$9,000,000","$8,700,000",6 yrs,Std (Ext)
+"Hamilton, Dougie",NJD,RD,Right,32,5,7,12,0.29,0,"$9,000,000","$11,550,000",7 yrs,Std
+"Guentzel, Jake",TBL,"LW, RW, C",Left,31,20,27,47,1.07,0,"$9,000,000","$9,947,368",7 yrs,Std (Ext)
+"Chychrun, Jakob",WSH,"LD, RD",Left,27,15,17,32,0.71,0,"$9,000,000","$11,000,000",8 yrs,Std (Ext)
+"Kaprizov, Kirill",MIN,"LW, RW",Left,28,25,27,52,1.11,0,"$9,000,000","$7,500,000",5 yrs,Std
+"Hughes, Luke",NJD,"LD, RD",Left,22,5,19,24,0.52,0,"$9,000,000","$9,000,000",7 yrs,Std (Ext)
+"Pietrangelo, Alex",VGK,RD,Right,35,0,0,0,0,0,"$8,800,000","$10,000,000",7 yrs,Std
+"Meier, Timo",NJD,"RW, LW",Left,29,12,13,25,0.61,0,"$8,800,000","$10,750,000",8 yrs,Std (Ext)
+"Konecny, Travis",PHI,"RW, LW",Right,28,14,24,38,0.88,0,"$8,750,000","$11,000,000",8 yrs,Std
+"Larkin, Dylan",DET,"C, RW",Left,29,23,19,42,0.89,0,"$8,700,000","$10,000,000",8 yrs,Std (Ext)
+"Laine, Patrik",MTL,"LW, RW",Right,27,0,1,1,0.2,0,"$8,700,000","$9,100,000",4 yrs,Std
+"Crosby, Sidney",PIT,"C, LW",Left,38,24,25,49,1.11,0,"$8,700,000","$9,780,000",2 yrs,Std (Ext)
+"Reinhart, Sam",FLA,"RW, LW, C",Right,30,24,21,45,1,0,"$8,625,000","$10,000,000",8 yrs,Std (Ext)
+"Seider, Moritz",DET,RD,Right,24,7,26,33,0.7,0,"$8,550,000","$8,550,000",7 yrs,Std (Ext)
+"Horvat, Bo",NYI,C,Left,30,21,12,33,0.92,0,"$8,500,000","$8,500,000",8 yrs,Std (Ext)
+"Faber, Brock",MIN,RD,Right,23,10,18,28,0.6,0,"$8,500,000","$10,000,000",8 yrs,Std
+"Hellebuyck, Connor",WPG,G,Left,32,0,0,0,0,0.901,"$8,500,000","$10,000,000",7 yrs,Std (Ext)
+"Forsberg, Filip",NSH,LW,Right,31,16,16,32,0.71,0,"$8,500,000","$10,000,000",8 yrs,Std (Ext)
+"Provorov, Ivan",CBJ,"LD, RD",Left,29,5,13,18,0.4,0,"$8,500,000","$9,000,000",7 yrs,Std (Ext)
+"Scheifele, Mark",WPG,C,Right,32,22,30,52,1.18,0,"$8,500,000","$10,000,000",7 yrs,Std (Ext)
+"Zibanejad, Mika",NYR,"C, RW",Right,32,18,23,41,0.89,0,"$8,500,000","$10,000,000",8 yrs,Std (Ext)
+"Sergachev, Mikhail",UTA,LD,Left,27,7,25,32,0.7,0,"$8,500,000","$11,050,000",8 yrs,Std (Ext)
+"Ehlers, Nikolaj",CAR,LW,Left,29,11,23,34,0.74,0,"$8,500,000","$10,000,000",6 yrs,Std
+"Dubois, Pierre-Luc",WSH,"C, LW",Left,27,0,0,0,0,0,"$8,500,000","$11,350,000",8 yrs,Std (Ext)
+"Heiskanen, Miro",DAL,"RD, LD",Left,26,7,29,36,0.78,0,"$8,450,000","$11,000,000",8 yrs,Std (Ext)
+"Hintz, Roope",DAL,"C, RW",Left,29,13,22,35,0.85,0,"$8,450,000","$10,000,000",8 yrs,Std (Ext)
+"Johnston, Wyatt",DAL,"C, RW",Right,22,25,26,51,1.11,0,"$8,400,000","$8,400,000",5 yrs,Std (Ext)
+"Power, Owen",BUF,"RD, LD",Left,23,3,11,14,0.33,0,"$8,350,000","$8,350,000",7 yrs,Std (Ext)
+"Stützle, Tim",OTT,"C, LW",Left,23,19,26,45,1.02,0,"$8,350,000","$9,000,000",8 yrs,Std (Ext)
+"Sorokin, Ilya",NYI,G,Left,30,0,0,0,0,0.915,"$8,250,000","$8,250,000",8 yrs,Std (Ext)
+"Oettinger, Jake",DAL,G,Left,27,0,1,0,0,0.902,"$8,250,000","$10,000,000",8 yrs,Std (Ext)
+"Swayman, Jeremy",BOS,G,Left,27,0,0,0,0,0.903,"$8,250,000","$10,000,000",8 yrs,Std
+"Ullmark, Linus",OTT,G,Left,32,0,0,0,0,0.881,"$8,250,000","$7,000,000",4 yrs,Std (Ext)
+"Tkachuk, Brady",OTT,LW,Left,26,8,13,21,0.88,0,"$8,205,714","$10,500,000",7 yrs,Std
+"Hertl, Tomas",VGK,"C, LW",Left,32,18,21,39,0.89,0,"$8,137,500","$10,000,000",8 yrs,Std (Ext)
+"Kyrou, Jordan",STL,RW,Right,27,8,10,18,0.5,0,"$8,125,000","$10,500,000",8 yrs,Std (Ext)
+"Thomas, Robert",STL,C,Right,26,11,22,33,0.79,0,"$8,125,000","$10,500,000",8 yrs,Std (Ext)
+"Raymond, Lucas",DET,"LW, RW",Right,23,14,35,49,1.09,0,"$8,075,000","$8,075,000",8 yrs,Std (Ext)
+"Sanderson, Jake",OTT,LD,Left,23,8,25,33,0.75,0,"$8,050,000","$8,050,000",8 yrs,Std (Ext)
+"Miller, J.T.",NYR,C,Left,32,11,13,24,0.63,0,"$8,000,000","$9,000,000",7 yrs,Std (Ext)
+"Hughes, Jack",NJD,C,Left,24,11,17,28,1,0,"$8,000,000","$8,500,000",8 yrs,Std (Ext)
+"Trouba, Jacob",ANA,"RD, LD",Right,31,7,11,18,0.41,0,"$8,000,000","$6,000,000",7 yrs,Std
+"Carlson, John",WSH,"RD, LD",Right,36,9,26,35,0.83,0,"$8,000,000","$6,000,000",8 yrs,Std (Ext)
+"Couture, Logan",SJS,C,Left,36,0,0,0,0,0,"$8,000,000","$7,000,000",8 yrs,Std (Ext)
+"Buchnevich, Pavel",STL,"RW, LW, C",Left,30,8,16,24,0.52,0,"$8,000,000","$8,000,000",6 yrs,Std (Ext)
+"Bennett, Sam",FLA,C,Left,29,16,19,35,0.78,0,"$8,000,000","$10,200,000",8 yrs,Std (Ext)
+"Stamkos, Steven",NSH,"C, LW, RW",Right,35,19,11,30,0.67,0,"$8,000,000","$8,750,000",4 yrs,Std
+"Chabot, Thomas",OTT,LD,Left,28,4,11,15,0.52,0,"$8,000,000","$10,000,000",8 yrs,Std (Ext)
+"Hedman, Victor",TBL,"LD, RD",Left,35,0,12,12,0.67,0,"$8,000,000","$10,000,000",4 yrs,Std (Ext)
+"Norris, Josh",BUF,C,Left,26,6,10,16,0.89,0,"$7,950,000","$9,500,000",8 yrs,Std
+"DeBrincat, Alex",DET,"RW, LW",Right,28,24,25,49,1.04,0,"$7,875,000","$8,250,000",4 yrs,Std
+"Bratt, Jesper",NJD,"RW, LW",Left,27,11,25,36,0.78,0,"$7,875,000","$9,000,000",8 yrs,Std (Ext)
+"Fiala, Kevin",LAK,LW,Left,29,16,15,31,0.69,0,"$7,875,000","$8,750,000",7 yrs,Std (Ext)
+"Suzuki, Nick",MTL,C,Right,26,14,36,50,1.09,0,"$7,875,000","$8,750,000",8 yrs,Std (Ext)
+"Weber, Shea",CHI,RD,Right,40,0,0,0,0,0,"$7,857,143","$1,000,000",14 yrs,Std
+"Caufield, Cole",MTL,RW,Right,25,21,22,43,0.93,0,"$7,850,000","$9,975,000",8 yrs,Std (Ext)
+"Hughes, Quinn",MIN,LD,Left,26,2,21,23,0.88,0,"$7,850,000","$10,250,000",6 yrs,Std
+"Svechnikov, Andrei",CAR,RW,Left,25,12,23,35,0.76,0,"$7,750,000","$10,000,000",8 yrs,Std
+"Lindholm, Elias",BOS,"C, RW",Right,31,8,22,30,0.83,0,"$7,750,000","$9,000,000",7 yrs,Std
+"Robertson, Jason",DAL,LW,Left,26,27,28,55,1.2,0,"$7,750,000","$9,300,000",4 yrs,Std
+"Knies, Matthew",TOR,LW,Left,23,12,26,38,0.9,0,"$7,750,000","$9,000,000",6 yrs,Std (Ext)
+"Couturier, Sean",PHI,C,Left,33,5,19,24,0.56,0,"$7,750,000","$9,000,000",8 yrs,Std (Ext)
+"Saros, Juuse",NSH,G,Left,30,0,0,0,0,0.897,"$7,740,000","$11,020,000",8 yrs,Std (Ext)
+"Peterka, JJ",UTA,"LW, RW",Left,23,15,15,30,0.65,0,"$7,700,000","$8,000,000",5 yrs,Std (Ext)
+"Slafkovsky, Juraj",MTL,LW,Left,21,17,21,38,0.83,0,"$7,600,000","$10,000,000",8 yrs,Std (Ext)
+"Spurgeon, Jared",MIN,RD,Right,36,4,9,13,0.28,0,"$7,575,000","$7,000,000",7 yrs,Std (Ext)
+"Nelson, Brock",COL,C,Left,34,22,16,38,0.84,0,"$7,500,000","$9,500,000",3 yrs,Std (Ext)
+"Vilardi, Gabriel",WPG,"RW, C",Right,26,18,22,40,0.91,0,"$7,500,000","$7,000,000",6 yrs,Std (Ext)
+"Miller, K'Andre",CAR,LD,Left,25,4,17,21,0.55,0,"$7,500,000","$7,500,000",8 yrs,Std (Ext)
+"Rielly, Morgan",TOR,"LD, RD",Left,31,5,21,26,0.59,0,"$7,500,000","$8,000,000",8 yrs,Std (Ext)
+"Lafrenière, Alexis",NYR,LW,Left,24,9,15,24,0.51,0,"$7,450,000","$10,000,000",7 yrs,Std (Ext)
+"Theodore, Shea",VGK,LD,Left,30,6,16,22,0.67,0,"$7,425,000","$9,500,000",7 yrs,Std (Ext)
+"Jarvis, Seth",CAR,"RW, LW, C",Right,23,21,12,33,0.87,0,"$7,420,087","$10,950,000",8 yrs,Std
+"Hanifin, Noah",VGK,LD,Left,28,2,16,18,0.53,0,"$7,350,000","$9,500,000",8 yrs,Std (Ext)
+"Dunn, Vince",SEA,"LD, RD",Left,29,6,19,25,0.58,0,"$7,350,000","$7,000,000",4 yrs,Std
+"Boeser, Brock",VAN,RW,Right,28,9,12,21,0.49,0,"$7,250,000","$8,250,000",7 yrs,Std
+"Toews, Devon",COL,LD,Left,31,1,12,13,0.33,0,"$7,250,000","$7,750,000",7 yrs,Std (Ext)
+"Hronek, Filip",VAN,RD,Right,28,3,24,27,0.6,0,"$7,250,000","$9,000,000",8 yrs,Std (Ext)
+"Hischier, Nico",NJD,C,Left,27,13,22,35,0.76,0,"$7,250,000","$8,000,000",7 yrs,Std (Ext)
+"Keller, Clayton",UTA,"RW, LW",Left,27,13,30,43,0.93,0,"$7,150,000","$7,000,000",8 yrs,Std (Ext)
+"Montour, Brandon",SEA,RD,Right,31,6,10,16,0.59,0,"$7,142,857","$7,000,000",7 yrs,Std
+"Guenther, Dylan",UTA,RW,Right,22,21,16,37,0.8,0,"$7,142,857","$9,000,000",8 yrs,Std (Ext)
+"Hayes, Kevin",PIT,"C, RW",Left,33,3,2,5,0.22,0,"$7,142,857","$5,250,000",7 yrs,Std (Ext)
+"Connor, Kyle",WPG,"LW, RW",Left,29,21,31,52,1.18,0,"$7,142,857","$7,000,000",7 yrs,Std
+"Beniers, Matty",SEA,C,Left,23,9,20,29,0.66,0,"$7,142,857","$7,150,000",7 yrs,Std
+"Thompson, Tage",BUF,"C, LW, RW",Right,28,22,20,42,0.95,0,"$7,142,857","$7,142,857",7 yrs,Std (Ext)
+"Cozens, Dylan",OTT,C,Right,24,12,19,31,0.7,0,"$7,100,000","$7,100,000",7 yrs,Std (Ext)
+"Lee, Anders",NYI,LW,Left,35,10,15,25,0.56,0,"$7,000,000","$4,500,000",7 yrs,Std
+"Kopitar, Anze",LAK,C,Left,38,6,15,21,0.57,0,"$7,000,000","$7,000,000",2 yrs,Std (Ext)
+"Skjei, Brady",NSH,LD,Left,31,1,12,13,0.29,0,"$7,000,000","$8,500,000",7 yrs,Std
+"Verhaeghe, Carter",FLA,"LW, RW, C",Left,30,13,21,34,0.77,0,"$7,000,000","$8,750,000",8 yrs,Std (Ext)
+"Landeskog, Gabriel",COL,LW,Left,33,7,15,22,0.54,0,"$7,000,000","$7,500,000",8 yrs,Std (Ext)
+"Vlasic, Marc-Edouard",SJS,"LD, RD",Left,38,0,0,0,0,0,"$7,000,000","$5,500,000",8 yrs,Std (Ext)
+"McTavish, Mason",ANA,C,Left,22,11,17,28,0.62,0,"$7,000,000","$7,000,000",6 yrs,Std (Ext)
+"Boldy, Matt",MIN,"LW, RW",Left,24,27,23,50,1.06,0,"$7,000,000","$7,700,000",7 yrs,Std (Ext)
+"Granlund, Mikael",ANA,"C, RW",Left,33,8,10,18,0.67,0,"$7,000,000","$7,000,000",3 yrs,Std
+"Kadri, Nazem",CGY,C,Left,35,8,24,32,0.71,0,"$7,000,000","$7,000,000",7 yrs,Std
+"Pionk, Neal",WPG,RD,Right,30,2,5,7,0.18,0,"$7,000,000","$8,000,000",6 yrs,Std (Ext)
+"Terry, Troy",ANA,"LW, RW",Right,28,13,29,42,0.98,0,"$7,000,000","$7,000,000",7 yrs,Std
+"Gavrikov, Vladislav",NYR,"RD, LD",Left,30,7,8,15,0.32,0,"$7,000,000","$9,000,000",7 yrs,Std
+"McDonagh, Ryan",TBL,LD,Left,36,4,4,8,0.44,0,"$6,750,000","$4,200,000",7 yrs,Std (Ext)
+"Hagel, Brandon",TBL,"LW, RW",Left,27,22,19,41,1.05,0,"$6,500,000","$9,000,000",8 yrs,Std (Ext)
+"Schenn, Brayden",STL,C,Left,34,9,9,18,0.39,0,"$6,500,000","$6,500,000",8 yrs,Std (Ext)
+"Gallagher, Brendan",MTL,"LW, RW",Right,33,3,11,14,0.3,0,"$6,500,000","$6,500,000",6 yrs,Std (Ext)
+"Fowler, Cam",STL,"LD, RD",Left,34,1,14,15,0.33,0,"$6,500,000","$6,250,000",8 yrs,Std (Ext)
+"Kreider, Chris",ANA,"LW, RW",Left,34,14,10,24,0.59,0,"$6,500,000","$5,000,000",7 yrs,Std (Ext)
+"Parayko, Colton",STL,RD,Right,32,0,12,12,0.26,0,"$6,500,000","$8,000,000",8 yrs,Std (Ext)
+"Orlov, Dmitry",SJS,LD,Left,34,1,21,22,0.49,0,"$6,500,000","$7,400,000",2 yrs,Std
+"Lindholm, Hampus",BOS,LD,Left,31,3,11,14,0.41,0,"$6,500,000","$8,000,000",8 yrs,Std (Ext)
+"Faulk, Justin",STL,RD,Right,33,11,10,21,0.46,0,"$6,500,000","$4,500,000",7 yrs,Std (Ext)
+"Dostal, Lukas",ANA,G,Left,25,0,0,0,0,0.887,"$6,500,000","$6,500,000",5 yrs,Std (Ext)
+"Necas, Martin",COL,"RW, LW, C",Right,26,21,36,57,1.27,0,"$6,500,000","$7,000,000",2 yrs,Std
+"Coronato, Matt",CGY,RW,Right,23,12,13,25,0.57,0,"$6,500,000","$7,000,000",7 yrs,Std (Ext)
+"Wilson, Tom",WSH,RW,Right,31,22,20,42,1.02,0,"$6,500,000","$7,500,000",7 yrs,Std (Ext)
+"Krug, Torey",STL,LD,Left,34,0,0,0,0,0,"$6,500,000","$6,500,000",7 yrs,Std
+"Gibson, John",DET,G,Left,32,0,1,0,0,0.903,"$6,400,000","$6,400,000",8 yrs,Std (Ext)
+"Slavin, Jaccob",CAR,LD,Left,31,0,1,1,0.14,0,"$6,395,955","$8,000,000",8 yrs,Std (Ext)
+"Hill, Adin",VGK,G,Left,29,0,0,0,0,0.888,"$6,250,000","$8,400,000",6 yrs,Std (Ext)
+"Killorn, Alex",ANA,"LW, RW",Left,36,4,9,13,0.29,0,"$6,250,000","$6,250,000",4 yrs,Std
+"Romanov, Alexander",NYI,LD,Left,26,0,1,1,0.07,0,"$6,250,000","$6,250,000",8 yrs,Std (Ext)
+"Cirelli, Anthony",TBL,C,Left,28,12,16,28,0.7,0,"$6,250,000","$8,125,000",8 yrs,Std (Ext)
+"Byram, Bowen",BUF,"LD, RD",Left,24,10,15,25,0.57,0,"$6,250,000","$6,250,000",2 yrs,Std (Ext)
+"Stephenson, Chandler",SEA,C,Left,31,11,16,27,0.64,0,"$6,250,000","$6,250,000",7 yrs,Std
+"Severson, Damon",CBJ,"RD, LD",Right,31,3,14,17,0.38,0,"$6,250,000","$7,500,000",8 yrs,Std (Ext)
+"Morrissey, Josh",WPG,LD,Left,30,7,29,36,0.82,0,"$6,250,000","$4,800,000",8 yrs,Std (Ext)
+"Weegar, MacKenzie",CGY,"RD, LD",Right,32,3,13,16,0.36,0,"$6,250,000","$6,250,000",8 yrs,Std (Ext)
+"Ekholm, Mattias",EDM,"LD, RD",Left,35,3,16,19,0.41,0,"$6,250,000","$6,500,000",4 yrs,Std (Ext)
+"Byfield, Quinton",LAK,"C, RW",Left,23,8,19,27,0.61,0,"$6,250,000","$7,000,000",5 yrs,Std (2-way)
+"Ellis, Ryan",CHI,RD,Right,35,0,0,0,0,0,"$6,250,000","$5,500,000",8 yrs,Std (Ext)
+"Sanheim, Travis",PHI,"LD, RD",Left,29,5,14,19,0.43,0,"$6,250,000","$8,125,000",8 yrs,Std (Ext)
+"Tippett, Owen",PHI,"RW, LW",Right,26,14,12,26,0.59,0,"$6,200,000","$7,500,000",8 yrs,Std (2-way)
+"Pulock, Ryan",NYI,"RD, LD",Right,31,1,18,19,0.42,0,"$6,150,000","$6,150,000",8 yrs,Std
+"Nichushkin, Valeri",COL,"RW, LW",Left,30,11,15,26,0.7,0,"$6,125,000","$7,300,000",8 yrs,Std (Ext)
+"Ekblad, Aaron",FLA,RD,Right,29,3,15,18,0.41,0,"$6,100,000","$7,900,000",8 yrs,Std (Ext)
+"Malkin, Evgeni",PIT,C,Left,39,9,22,31,1.07,0,"$6,100,000","$4,800,000",4 yrs,Std (Ext)
+"Letang, Kris",PIT,"RD, LD",Right,38,3,19,22,0.5,0,"$6,100,000","$4,800,000",6 yrs,Std (Ext)
+"Markstrom, Jacob",NJD,G,Left,35,0,2,0,0,0.879,"$6,000,000","$6,000,000",6 yrs,Std
+"Brodin, Jonas",MIN,LD,Left,32,3,12,15,0.36,0,"$6,000,000","$7,500,000",7 yrs,Std (Ext)
+"Binnington, Jordan",STL,G,Left,32,0,1,0,0,0.871,"$6,000,000","$6,500,000",6 yrs,Std (Ext)
+"Palat, Ondrej",NJD,"LW, RW",Left,34,4,6,10,0.22,0,"$6,000,000","$4,950,000",5 yrs,Std
+"Durzi, Sean",UTA,"RD, LD",Right,27,3,10,13,0.52,0,"$6,000,000","$5,600,000",4 yrs,Std (Ext)
+"Toffoli, Tyler",SJS,"RW, LW, C",Right,33,13,19,32,0.71,0,"$6,000,000","$7,500,000",4 yrs,Std
+"Grubauer, Philipp",SEA,G,Left,34,0,0,0,0,0.924,"$5,900,000","$5,600,000",6 yrs,Std
+"Karlsson, William",VGK,C,Left,33,4,3,7,0.5,0,"$5,900,000","$5,600,000",8 yrs,Std (Ext)
+"Thompson, Logan",WSH,G,Right,28,0,1,0,0,0.916,"$5,850,000","$7,000,000",6 yrs,Std (Ext)
+"Schmaltz, Nick",UTA,"LW, C",Right,29,16,25,41,0.89,0,"$5,850,000","$8,500,000",7 yrs,Std (Ext)
+"Pelech, Adam",NYI,"LD, RD",Left,31,3,4,7,0.16,0,"$5,750,000","$5,750,000",8 yrs,Std
+"Mittelstadt, Casey",BOS,C,Left,27,10,10,20,0.56,0,"$5,750,000","$6,000,000",3 yrs,Std (Ext)
+"Samberg, Dylan",WPG,LD,Left,26,0,7,7,0.25,0,"$5,750,000","$4,250,000",3 yrs,Std (Ext)
+"Forsling, Gustav",FLA,LD,Left,29,2,15,17,0.38,0,"$5,750,000","$6,525,000",8 yrs,Std (Ext)
+"Roy, Matt",WSH,RD,Right,30,1,12,13,0.28,0,"$5,750,000","$4,050,000",6 yrs,Std
+"Zegras, Trevor",PHI,"RW, LW, C",Left,24,17,24,41,0.93,0,"$5,750,000","$5,750,000",3 yrs,Std
+"Sharangovich, Yegor",CGY,"C, RW, LW",Left,27,8,6,14,0.34,0,"$5,750,000","$5,750,000",5 yrs,Std (Ext)
+"Copp, Andrew",DET,C,Left,31,8,20,28,0.6,0,"$5,625,000","$5,750,000",5 yrs,Std
+"Trocheck, Vincent",NYR,C,Right,32,11,16,27,0.82,0,"$5,625,000","$6,000,000",7 yrs,Std
+"Guhle, Kaiden",MTL,"LD, RD",Left,23,1,1,2,0.29,0,"$5,550,000","$7,000,000",6 yrs,Std
+"Kempe, Adrian",LAK,"RW, LW",Left,29,15,20,35,0.78,0,"$5,500,000","$5,500,000",4 yrs,Std (Ext)
+"Burakovsky, Andre",CHI,"LW, RW",Left,30,10,19,29,0.71,0,"$5,500,000","$5,000,000",5 yrs,Std
+"Pesce, Brett",NJD,RD,Right,31,1,5,6,0.27,0,"$5,500,000","$6,000,000",6 yrs,Std
+"Schwartz, Jaden",SEA,"LW, RW",Left,33,8,7,15,0.6,0,"$5,500,000","$4,500,000",5 yrs,Std
+"DeBrusk, Jake",VAN,"LW, RW",Left,29,12,10,22,0.5,0,"$5,500,000","$6,000,000",7 yrs,Std
+"Marchessault, Jonathan",NSH,"RW, C",Right,35,7,3,10,0.36,0,"$5,500,000","$9,850,000",5 yrs,Std
+"Anderson, Josh",MTL,"RW, LW",Right,31,9,4,13,0.33,0,"$5,500,000","$5,000,000",7 yrs,Std (Ext)
+"Pettersson, Marcus",VAN,LD,Left,29,1,8,9,0.2,0,"$5,500,000","$8,500,000",6 yrs,Std (Ext)
+"Geekie, Morgan",BOS,"LW, RW, C",Right,27,25,16,41,0.91,0,"$5,500,000","$5,250,000",6 yrs,Std (Ext)
+"Hague, Nicolas",NSH,"LD, RD",Left,27,2,9,11,0.3,0,"$5,500,000","$5,500,000",4 yrs,Std (Ext)
+"Danault, Phillip",MTL,C,Left,32,0,5,5,0.17,0,"$5,500,000","$5,750,000",6 yrs,Std
+"Monahan, Sean",CBJ,C,Left,31,6,16,22,0.54,0,"$5,500,000","$5,400,000",5 yrs,Std
+"Bertuzzi, Tyler",CHI,"LW, RW",Left,30,24,13,37,0.86,0,"$5,500,000","$6,000,000",4 yrs,Std
+"Hyman, Zach",EDM,"LW, RW",Right,33,14,11,25,0.93,0,"$5,500,000","$6,425,000",7 yrs,Std
+"Dvorak, Christian",PHI,"C, LW",Left,29,10,19,29,0.67,0,"$5,400,000","$5,400,000",1 yrs,Std
+"Merzlikins, Elvis",CBJ,G,Left,31,0,1,0,0,0.877,"$5,400,000","$5,525,000",5 yrs,Std (Ext)
+"Bjorkstrand, Oliver",TBL,"RW, LW",Right,30,6,15,21,0.48,0,"$5,400,000","$6,000,000",5 yrs,Std (Ext)
+"Teravainen, Teuvo",CHI,"LW, RW, C",Left,31,9,12,21,0.47,0,"$5,400,000","$5,500,000",3 yrs,Std
+"Jarry, Tristan",EDM,G,Left,30,0,0,0,0,0.909,"$5,375,000","$5,425,000",5 yrs,Std
+"Bahl, Kevin",CGY,"LD, RD",Left,25,3,5,8,0.18,0,"$5,350,000","$5,350,000",6 yrs,Std (Ext)
+"Larsson, Adam",SEA,"RD, LD",Right,33,3,7,10,0.23,0,"$5,250,000","$6,000,000",4 yrs,Std (Ext)
+"Marchand, Brad",FLA,LW,Left,37,23,23,46,1.12,0,"$5,250,000","$7,500,000",6 yrs,Std (Ext)
+"Coyle, Charlie",CBJ,"C, RW",Right,33,7,19,26,0.58,0,"$5,250,000","$4,500,000",6 yrs,Std (Ext)
+"Kuemper, Darcy",LAK,G,Left,35,0,0,0,0,0.905,"$5,250,000","$4,500,000",5 yrs,Std
+"Lindell, Esa",DAL,LD,Left,31,4,16,20,0.43,0,"$5,250,000","$6,500,000",5 yrs,Std (2-way)
+"Eriksson Ek, Joel",MIN,C,Left,28,11,21,32,0.71,0,"$5,250,000","$7,500,000",8 yrs,Std (Ext)
+"Blackwood, Mackenzie",COL,G,Left,29,0,0,0,0,0.924,"$5,250,000","$5,250,000",5 yrs,Std (Ext)
+"Cernak, Erik",TBL,"RD, LD",Right,28,0,5,5,0.2,0,"$5,200,000","$6,760,000",8 yrs,Std (Ext)
+"York, Cam",PHI,"RD, LD",Left,25,3,15,18,0.49,0,"$5,150,000","$5,150,000",5 yrs,Std (Ext)
+"Rust, Bryan",PIT,"LW, RW",Right,33,16,20,36,0.9,0,"$5,125,000","$5,130,000",6 yrs,Std (Ext)
+"Kane, Evander",VAN,LW,Left,34,7,14,21,0.48,0,"$5,125,000","$4,000,000",4 yrs,Std (Ext)
+"Nugent-Hopkins, Ryan",EDM,"RW, C, LW",Left,32,11,26,37,1,0,"$5,125,000","$6,000,000",8 yrs,Std (Ext)
+"Compher, J.T.",DET,"C, LW",Right,30,5,11,16,0.34,0,"$5,100,000","$5,100,000",5 yrs,Std
+"Ristolainen, Rasmus",PHI,RD,Right,31,0,3,3,0.23,0,"$5,100,000","$5,500,000",5 yrs,Std (Ext)
+"Wennberg, Alexander",SJS,C,Left,31,10,22,32,0.71,0,"$5,000,000","$5,000,000",2 yrs,Std
+"Lundell, Anton",FLA,C,Left,24,14,19,33,0.73,0,"$5,000,000","$5,900,000",6 yrs,Std
+"Strome, Dylan",WSH,C,Left,28,10,24,34,0.77,0,"$5,000,000","$4,500,000",5 yrs,Std (Ext)
+"Barbashev, Ivan",VGK,"LW, RW",Left,30,12,20,32,0.73,0,"$5,000,000","$4,200,000",5 yrs,Std (Ext)
+"McCann, Jared",SEA,"LW, C",Left,29,9,7,16,0.8,0,"$5,000,000","$4,250,000",5 yrs,Std (Ext)
+"Pageau, Jean-Gabriel",NYI,"C, RW",Right,33,7,10,17,0.46,0,"$5,000,000","$3,500,000",6 yrs,Std (Ext)
+"Farabee, Joel",CGY,LW,Left,25,10,9,19,0.42,0,"$5,000,000","$5,750,000",6 yrs,Std (Ext)
+"Daccord, Joey",SEA,G,Left,29,0,3,0,0,0.903,"$5,000,000","$5,000,000",5 yrs,Std (Ext)
+"Rossi, Marco",VAN,C,Left,24,4,9,13,0.76,0,"$5,000,000","$4,000,000",3 yrs,Std (Ext)
+"Zadorov, Nikita",BOS,LD,Left,30,1,14,15,0.33,0,"$5,000,000","$5,150,000",6 yrs,Std
+"Rakell, Rickard",PIT,RW,Right,32,6,11,17,0.71,0,"$5,000,000","$4,800,000",6 yrs,Std (Ext)
+"McLeod, Ryan",BUF,C,Left,26,9,18,27,0.61,0,"$5,000,000","$5,000,000",4 yrs,Std (Ext)
+"Strome, Ryan",ANA,C,Right,32,2,4,6,0.25,0,"$5,000,000","$5,000,000",5 yrs,Std
+"Girard, Samuel",COL,"LD, RD",Left,27,3,8,11,0.37,0,"$5,000,000","$5,000,000",7 yrs,Std (Ext)
+"Demko, Thatcher",VAN,G,Left,30,0,1,0,0,0.897,"$5,000,000","$5,000,000",5 yrs,Std (Ext)
+"Batherson, Drake",OTT,"RW, LW",Right,27,17,23,40,0.98,0,"$4,975,000","$6,500,000",6 yrs,Std
+"Garland, Conor",VAN,RW,Right,29,7,15,22,0.65,0,"$4,950,000","$5,000,000",5 yrs,Std (Ext)
+"Coleman, Blake",CGY,"LW, RW",Left,34,13,8,21,0.48,0,"$4,900,000","$4,900,000",6 yrs,Std
+"DeMelo, Dylan",WPG,RD,Right,32,2,13,15,0.34,0,"$4,900,000","$5,000,000",4 yrs,Std (Ext)
+"Matheson, Mike",MTL,LD,Left,31,5,16,21,0.49,0,"$4,875,000","$6,500,000",8 yrs,Std (Ext)
+"Kotkaniemi, Jesperi",CAR,C,Left,25,2,4,6,0.23,0,"$4,820,000","$4,820,000",8 yrs,Std (Ext)
+"Tuch, Alex",BUF,RW,Right,29,15,22,37,0.86,0,"$4,750,000","$4,750,000",7 yrs,Std (Ext)
+"Chiarot, Ben",DET,LD,Left,34,4,6,10,0.21,0,"$4,750,000","$4,250,000",4 yrs,Std
+"Mikheyev, Ilya",CHI,RW,Left,31,8,6,14,0.34,0,"$4,750,000","$4,150,000",4 yrs,Std
+"Zucker, Jason",BUF,"LW, RW, C",Left,33,10,10,20,0.8,0,"$4,750,000","$4,750,000",2 yrs,Std (Ext)
+"Eberle, Jordan",SEA,RW,Right,35,16,13,29,0.69,0,"$4,750,000","$4,750,000",2 yrs,Std (Ext)
+"Vejmelka, Karel",UTA,G,Right,29,0,1,0,0,0.9,"$4,750,000","$5,750,000",5 yrs,Std (Ext)
+"Palmieri, Kyle",NYI,"LW, RW, C",Right,34,6,12,18,0.72,0,"$4,750,000","$4,750,000",2 yrs,Std (Ext)
+"Zacha, Pavel",BOS,"C, LW",Left,28,13,18,31,0.69,0,"$4,750,000","$4,750,000",4 yrs,Std (Ext)
+"Luukkonen, Ukko-Pekka",BUF,G,Left,26,0,0,0,0,0.904,"$4,750,000","$4,750,000",5 yrs,Std (2-way)
+"Tarasenko, Vladimir",MIN,"RW, LW",Left,34,8,12,20,0.5,0,"$4,750,000","$4,750,000",2 yrs,Std
+"Vlasic, Alex",CHI,"LD, RD",Left,24,2,8,10,0.22,0,"$4,600,000","$5,800,000",6 yrs,Std (Ext)
+"Zub, Artem",OTT,RD,Right,30,3,10,13,0.3,0,"$4,600,000","$4,800,000",4 yrs,Std (Ext)
+"Oleksiak, Jamie",SEA,"LD, RD",Left,33,3,5,8,0.19,0,"$4,600,000","$3,750,000",5 yrs,Std (Ext)
+"Sandin, Rasmus",WSH,LD,Left,25,2,11,13,0.33,0,"$4,600,000","$5,000,000",5 yrs,Std (Ext)
+"Broberg, Philip",STL,"LD, RD",Left,24,2,13,15,0.33,0,"$4,580,917","$4,580,917",2 yrs,Std
+"Vatrano, Frank",ANA,RW,Left,31,3,3,6,0.16,0,"$4,571,189","$3,000,000",3 yrs,Std (Ext)
+"Andersson, Rasmus",CGY,RD,Right,29,9,19,28,0.62,0,"$4,550,000","$4,550,000",6 yrs,Std (Ext)
+"Kakko, Kaapo",SEA,RW,Left,24,4,11,15,0.54,0,"$4,525,000","$4,525,000",3 yrs,Std (Ext)
+"Lehkonen, Artturi",COL,"LW, RW",Left,30,15,19,34,0.76,0,"$4,500,000","$4,000,000",5 yrs,Std
+"Tanev, Chris",TOR,RD,Right,36,0,2,2,0.18,0,"$4,500,000","$5,600,000",6 yrs,Std
+"Ceci, Cody",LAK,RD,Right,32,1,7,8,0.18,0,"$4,500,000","$4,500,000",4 yrs,Std
+"Manson, Josh",COL,RD,Right,34,4,15,19,0.42,0,"$4,500,000","$3,500,000",4 yrs,Std
+"Lankinen, Kevin",VAN,G,Left,30,0,1,0,0,0.883,"$4,500,000","$5,000,000",5 yrs,Std (Ext)
+"Marchment, Mason",CBJ,LW,Left,30,4,9,13,0.45,0,"$4,500,000","$3,600,000",4 yrs,Std
+"Duchene, Matt",DAL,"C, RW",Left,34,4,6,10,0.48,0,"$4,500,000","$6,000,000",4 yrs,Std (Ext)
+"Bunting, Michael",NSH,"LW, RW",Left,30,11,14,25,0.56,0,"$4,500,000","$4,500,000",3 yrs,Std
+"Backlund, Mikael",CGY,C,Left,36,10,17,27,0.6,0,"$4,500,000","$4,500,000",2 yrs,Std (Ext)
+"Foligno, Nick",CHI,"LW, C",Left,38,1,7,8,0.33,0,"$4,500,000","$3,900,000",2 yrs,Std (Ext)
+"Graves, Ryan",PIT,"LD, RD",Left,30,1,0,1,0.06,0,"$4,500,000","$4,750,000",6 yrs,Std
+"Lindgren, Ryan",SEA,LD,Left,27,1,6,7,0.16,0,"$4,500,000","$5,500,000",4 yrs,Std
+"O'Reilly, Ryan",NSH,C,Left,34,13,25,38,0.84,0,"$4,500,000","$4,000,000",4 yrs,Std
+"Knight, Spencer",CHI,G,Left,24,0,1,0,0,0.91,"$4,500,000","$4,500,000",3 yrs,Std (Ext)
+"McCabe, Jake",TOR,"LD, RD",Left,32,3,13,16,0.37,0,"$4,491,898","$6,000,000",5 yrs,Std (Ext)
+"Chytil, Filip",VAN,C,Left,26,3,0,3,0.5,0,"$4,437,500","$4,875,000",4 yrs,Std (Ext)
+"Murphy, Connor",CHI,RD,Right,32,1,7,8,0.17,0,"$4,400,000","$3,650,000",4 yrs,Std (Ext)
+"Marino, John",UTA,"RD, LD",Right,28,3,17,20,0.43,0,"$4,400,000","$5,300,000",6 yrs,Std (Ext)
+"Tavares, John",TOR,C,Left,35,16,24,40,0.89,0,"$4,380,000","$5,500,000",4 yrs,Std (Ext)
+"Frost, Morgan",CGY,C,Left,26,8,12,20,0.44,0,"$4,375,000","$4,375,000",2 yrs,Std (Ext)
+"Middleton, Jake",MIN,LD,Left,30,1,8,9,0.23,0,"$4,350,000","$4,600,000",4 yrs,Std (Ext)
+"Kuzmenko, Andrei",LAK,LW,Right,29,9,8,17,0.42,0,"$4,300,000","$4,300,000",1 yrs,Std (Ext)
+"Crouse, Lawson",UTA,"LW, RW",Left,28,11,11,22,0.48,0,"$4,300,000","$4,800,000",5 yrs,Std
+"Samuelsson, Mattias",BUF,"LD, RD",Left,25,7,15,22,0.52,0,"$4,285,714","$4,285,714",7 yrs,Std (Ext)
+"Zetterlund, Fabian",OTT,LW,Right,26,11,9,20,0.45,0,"$4,275,000","$3,800,000",3 yrs,Std (Ext)
+"McBain, Jack",UTA,"C, LW",Left,26,5,7,12,0.26,0,"$4,250,000","$4,750,000",5 yrs,Std (Ext)
+"Dickinson, Jason",CHI,"C, LW",Left,30,5,4,9,0.27,0,"$4,250,000","$3,650,000",2 yrs,Std (Ext)
+"Mrazek, Petr",ANA,G,Left,33,0,0,0,0,0.858,"$4,250,000","$3,650,000",2 yrs,Std (Ext)
+"Moore, Trevor",LAK,"RW, LW",Left,30,5,8,13,0.35,0,"$4,200,000","$4,500,000",5 yrs,Std (Ext)
+"Voronkov, Dmitri",CBJ,LW,Left,25,16,13,29,0.64,0,"$4,175,000","$4,000,000",2 yrs,Std (Ext)
+"Fabbro, Dante",CBJ,RD,Right,27,2,4,6,0.13,0,"$4,125,000","$5,125,000",4 yrs,Std (Ext)
+"Zuccarello, Mats",MIN,RW,Left,38,5,16,21,0.78,0,"$4,125,000","$3,550,000",2 yrs,Std (Ext)
+"Anderson, Mikey",LAK,LD,Left,26,2,6,8,0.18,0,"$4,125,000","$4,200,000",8 yrs,Std (Ext)
+"Suter, Pius",STL,"C, LW",Left,29,7,7,14,0.38,0,"$4,125,000","$4,250,000",2 yrs,Std
+"Laferriere, Alex",LAK,RW,Right,24,12,10,22,0.49,0,"$4,100,000","$3,500,000",3 yrs,Std (Ext)
+"Carlo, Brandon",TOR,RD,Right,29,0,3,3,0.14,0,"$4,100,000","$4,200,000",6 yrs,Std (Ext)
+"Borgen, Will",NYR,RD,Right,29,2,2,4,0.1,0,"$4,100,000","$5,000,000",5 yrs,Std (Ext)
+"Jensen, Nick",OTT,"RD, LD",Right,35,2,8,10,0.24,0,"$4,050,000","$3,000,000",3 yrs,Std (Ext)
+"Dillon, Brenden",NJD,LD,Left,35,3,9,12,0.26,0,"$4,000,000","$4,000,000",3 yrs,Std
+"Dumoulin, Brian",LAK,LD,Left,34,0,10,10,0.22,0,"$4,000,000","$4,000,000",3 yrs,Std
+"Perron, David",OTT,LW,Right,37,8,13,21,0.48,0,"$4,000,000","$4,000,000",2 yrs,35+ Contract
+"Mercer, Dawson",NJD,"LW, RW, C",Right,24,12,16,28,0.61,0,"$4,000,000","$4,750,000",3 yrs,Std (2-way)
+"Gudbranson, Erik",CBJ,RD,Right,34,0,0,0,0,0,"$4,000,000","$3,500,000",4 yrs,Std
+"Klingberg, John",SJS,RD,Right,33,9,7,16,0.5,0,"$4,000,000","$4,000,000",1 yrs,Std
+"Kovacevic, Johnathan",NJD,RD,Right,28,0,1,1,0.5,0,"$4,000,000","$5,250,000",5 yrs,Std (Ext)
+"Drouin, Jonathan",NYI,LW,Left,30,3,17,20,0.51,0,"$4,000,000","$4,000,000",2 yrs,Std
+"Korpisalo, Joonas",BOS,G,Left,31,0,0,0,0,0.894,"$4,000,000","$4,500,000",5 yrs,Std
+"Greenway, Jordan",BUF,LW,Left,28,1,4,5,0.17,0,"$4,000,000","$4,000,000",2 yrs,Std (Ext)
+"Foligno, Marcus",MIN,LW,Left,34,2,4,6,0.16,0,"$4,000,000","$4,500,000",4 yrs,Std (Ext)
+"Leddy, Nick",SJS,"LD, RD",Left,34,0,3,3,0.17,0,"$4,000,000","$3,000,000",4 yrs,Std
+"Niederreiter, Nino",WPG,RW,Left,33,6,11,17,0.4,0,"$4,000,000","$4,000,000",3 yrs,Std (Ext)
+"Cates, Noah",PHI,"C, LW",Left,26,10,14,24,0.55,0,"$4,000,000","$5,000,000",4 yrs,Std (Ext)
+"Gudas, Radko",ANA,RD,Right,35,1,7,8,0.25,0,"$4,000,000","$4,000,000",3 yrs,Std
+"Colton, Ross",COL,"RW, LW, C",Left,29,5,15,20,0.44,0,"$4,000,000","$4,000,000",4 yrs,Std
+"Donato, Ryan",CHI,"C, RW, LW",Left,29,10,8,18,0.39,0,"$4,000,000","$5,250,000",4 yrs,Std (Ext)
+"Hartman, Ryan",MIN,"C, RW",Right,31,12,7,19,0.44,0,"$4,000,000","$4,000,000",3 yrs,Std (Ext)
+"Harley, Thomas",DAL,"LD, RD",Left,24,2,14,16,0.47,0,"$4,000,000","$4,500,000",2 yrs,Std (Ext)
+"Arvidsson, Viktor",BOS,LW,Right,32,9,13,22,0.65,0,"$4,000,000","$4,000,000",2 yrs,Std
+"Cuylle, Will",NYR,"LW, RW",Left,23,10,13,23,0.49,0,"$3,900,000","$3,120,000",2 yrs,Std (Ext)
+"Edmundson, Joel",LAK,LD,Left,32,2,14,16,0.36,0,"$3,850,000","$4,500,000",4 yrs,Std
+"Marchenko, Kirill",CBJ,RW,Right,25,16,21,37,0.9,0,"$3,850,000","$3,975,000",3 yrs,Std
+"Frederic, Trent",EDM,"C, LW",Left,27,2,1,3,0.07,0,"$3,850,000","$4,050,000",8 yrs,Std (Ext)
+"Zary, Connor",CGY,"RW, C, LW",Left,24,8,7,15,0.35,0,"$3,775,000","$3,775,000",3 yrs,Std (Ext)
+"Carrier, Alexandre",MTL,RD,Right,29,3,11,14,0.3,0,"$3,750,000","$3,850,000",3 yrs,Std
+"Jenner, Boone",CBJ,"LW, C",Left,32,7,14,21,0.68,0,"$3,750,000","$3,750,000",4 yrs,Std (Ext)
+"Gustavsson, Filip",MIN,G,Left,27,0,0,0,0,0.911,"$3,750,000","$3,000,000",3 yrs,Std
+"Neighbours, Jake",STL,"LW, RW",Left,23,11,7,18,0.53,0,"$3,750,000","$3,500,000",2 yrs,Std (Ext)
+"Dumba, Mathew",PIT,RD,Right,31,1,2,3,0.27,0,"$3,750,000","$3,500,000",2 yrs,Std
+"Domi, Max",TOR,"RW, C, LW",Left,30,5,15,20,0.47,0,"$3,750,000","$4,000,000",4 yrs,Std (Ext)
+"Pinto, Shane",OTT,C,Right,25,13,10,23,0.68,0,"$3,750,000","$5,000,000",2 yrs,Std
+"Brodie, TJ",CHI,"LD, RD",Left,35,0,0,0,0,0,"$3,750,000","$3,225,000",2 yrs,Std
+"Foerster, Tyson",PHI,"LW, RW",Right,23,10,3,13,0.62,0,"$3,750,000","$3,500,000",2 yrs,Std (Ext)
+"Iafallo, Alex",WPG,"LW, RW",Left,32,8,8,16,0.36,0,"$3,666,667","$4,000,000",3 yrs,Std (Ext)
+"Woll, Joseph",TOR,G,Left,27,0,0,0,0,0.92,"$3,666,667","$4,000,000",3 yrs,Std (Ext)
+"McNabb, Brayden",VGK,"RD, LD",Left,34,2,1,3,0.08,0,"$3,650,000","$4,650,000",3 yrs,Std (Ext)
+"Goodrow, Barclay",SJS,"LW, RW, C",Left,32,3,5,8,0.18,0,"$3,641,667","$3,750,000",6 yrs,Std (Ext)
+"Holmstrom, Simon",NYI,"RW, LW",Left,24,12,11,23,0.52,0,"$3,625,000","$3,500,000",2 yrs,Std (Ext)
+"Mangiapane, Andrew",EDM,"LW, RW",Left,29,5,6,11,0.27,0,"$3,600,000","$3,600,000",2 yrs,Std
+"Walker, Sean",CAR,RD,Right,31,4,8,12,0.26,0,"$3,600,000","$6,225,000",5 yrs,Std
+"Duclair, Anthony",NYI,"LW, RW",Left,30,7,11,18,0.43,0,"$3,500,000","$3,500,000",4 yrs,Std
+"Schmidt, Nate",UTA,"LD, RD",Left,34,2,11,13,0.28,0,"$3,500,000","$4,000,000",3 yrs,Std
+"Ekman-Larsson, Oliver",TOR,"LD, RD",Left,34,7,20,27,0.6,0,"$3,500,000","$3,500,000",4 yrs,Std
+"Maatta, Olli",UTA,"LD, RD",Left,31,0,1,1,0.05,0,"$3,500,000","$3,500,000",3 yrs,Std (Ext)
+"Mayfield, Scott",NYI,RD,Right,33,1,6,7,0.16,0,"$3,500,000","$3,500,000",7 yrs,Std
+"Novak, Tommy",PIT,"C, LW, RW",Left,28,8,13,21,0.48,0,"$3,500,000","$3,500,000",3 yrs,Std (Ext)
+"Foegele, Warren",LAK,LW,Left,29,6,2,8,0.22,0,"$3,500,000","$3,500,000",3 yrs,Std
+"Trenin, Yakov",MIN,"RW, LW, C",Left,29,3,11,14,0.3,0,"$3,500,000","$4,000,000",4 yrs,Std
+"Tolvanen, Eeli",SEA,"RW, LW",Left,26,8,18,26,0.6,0,"$3,475,000","$3,475,000",2 yrs,Std
+"Maccelli, Matias",TOR,LW,Left,25,7,10,17,0.5,0,"$3,425,000","$4,250,000",3 yrs,Std (2-way)
+"Walman, Jake",EDM,LD,Left,29,3,7,10,0.59,0,"$3,400,000","$3,300,000",3 yrs,Std (Ext)
+"Hofer, Joel",STL,G,Left,25,0,0,0,0,0.897,"$3,400,000","$3,400,000",2 yrs,Std (Ext)
+"Siegenthaler, Jonas",NJD,LD,Left,28,0,5,5,0.11,0,"$3,400,000","$3,200,000",5 yrs,Std (Ext)
+"Holl, Justin",DET,RD,Right,33,0,0,0,0,0,"$3,400,000","$3,400,000",3 yrs,Std
+"Jeannot, Tanner",BOS,"LW, RW",Left,28,4,13,17,0.4,0,"$3,400,000","$4,250,000",5 yrs,Std
+"Protas, Aliaksei",WSH,"RW, LW, C",Left,25,16,15,31,0.72,0,"$3,375,000","$3,750,000",5 yrs,Std (Ext)
+"Moser, J.J.",TBL,LD,Left,25,4,10,14,0.33,0,"$3,375,000","$4,050,000",2 yrs,Std
+"Quinn, Jack",BUF,RW,Right,24,9,15,24,0.55,0,"$3,375,000","$3,250,000",2 yrs,Std (Ext)
+"Dach, Kirby",MTL,"RW, C, LW",Right,24,5,2,7,0.47,0,"$3,362,500","$4,000,000",4 yrs,Std
+"Vladar, Dan",PHI,G,Left,28,0,0,0,0,0.907,"$3,350,000","$3,600,000",2 yrs,Std
+"Clifton, Connor",PIT,RD,Right,30,0,0,0,0,0,"$3,333,333","$3,333,333",3 yrs,Std
+"Brossoit, Laurent",SJS,G,Left,32,0,0,0,0,0,"$3,300,000","$3,300,000",2 yrs,Std
+"Fedotov, Ivan",CBJ,G,Left,29,0,0,0,0,0,"$3,275,000","$3,275,000",2 yrs,Std (Ext)
+"Lowry, Adam",WPG,C,Left,32,3,6,9,0.28,0,"$3,250,000","$2,500,000",5 yrs,Std (Ext)
+"Soucy, Carson",NYR,"LD, RD",Left,31,3,4,7,0.16,0,"$3,250,000","$2,500,000",3 yrs,Std
+"Perfetti, Cole",WPG,"RW, LW, C",Left,24,3,10,13,0.43,0,"$3,250,000","$3,500,000",2 yrs,Std
+"Joshua, Dakota",TOR,"LW, RW, C",Left,29,6,4,10,0.28,0,"$3,250,000","$3,500,000",4 yrs,Std (Ext)
+"Nyquist, Gustav",WPG,RW,Left,36,0,8,8,0.26,0,"$3,250,000","$3,250,000",1 yrs,Std
+"Lyubushkin, Ilya",DAL,RD,Right,31,1,6,7,0.21,0,"$3,250,000","$3,350,000",2 yrs,Std
+"Ferraro, Mario",SJS,LD,Left,27,3,8,11,0.24,0,"$3,250,000","$3,250,000",4 yrs,Std
+"Greig, Ridly",OTT,"RW, LW, C",Left,23,6,10,16,0.41,0,"$3,250,000","$2,750,000",4 yrs,Std (2-way)
+"Lohrei, Mason",BOS,"LD, RD",Left,24,4,14,18,0.44,0,"$3,200,000","$3,200,000",2 yrs,Std (Ext)
+"Rasmussen, Michael",DET,"LW, C, RW",Left,26,6,8,14,0.33,0,"$3,200,000","$2,950,000",4 yrs,Std (2-way)
+"Gostisbehere, Shayne",CAR,"LD, RD",Left,32,6,26,32,0.94,0,"$3,200,000","$3,200,000",3 yrs,Std
+"Hall, Taylor",CAR,"LW, RW",Left,34,9,14,23,0.5,0,"$3,166,667","$3,500,000",3 yrs,Std (Ext)
+"Haula, Erik",NSH,"C, LW",Left,34,7,16,23,0.51,0,"$3,150,000","$2,400,000",3 yrs,Std (Ext)
+"Paul, Nick",TBL,"C, LW",Left,30,5,6,11,0.44,0,"$3,150,000","$3,000,000",7 yrs,Std (Ext)
+"Montembeault, Sam",MTL,G,Left,29,0,0,0,0,0.869,"$3,150,000","$3,000,000",3 yrs,Std (Ext)
+"Martinook, Jordan",CAR,LW,Left,33,7,7,14,0.33,0,"$3,050,000","$4,575,000",3 yrs,Std
+"Henrique, Adam",EDM,"C, RW",Left,35,2,8,10,0.23,0,"$3,000,000","$3,000,000",2 yrs,Std
+"Kerfoot, Alexander",UTA,"LW, RW, C",Left,31,1,0,1,0.11,0,"$3,000,000","$3,000,000",1 yrs,Std (Ext)
+"Lindgren, Charlie",WSH,G,Right,32,0,1,0,0,0.888,"$3,000,000","$3,500,000",3 yrs,Std (Ext)
+"Brown, Connor",NJD,"RW, LW",Right,31,9,8,17,0.44,0,"$3,000,000","$3,500,000",4 yrs,Std
+"Luostarinen, Eetu",FLA,"LW, RW, C",Left,27,4,15,19,0.51,0,"$3,000,000","$3,000,000",3 yrs,Std (Ext)
+"Rodrigues, Evan",FLA,"RW, C, LW",Right,32,9,12,21,0.47,0,"$3,000,000","$3,000,000",4 yrs,Std
+"Jokiharju, Henri",BOS,RD,Right,26,0,9,9,0.31,0,"$3,000,000","$3,000,000",3 yrs,Std (Ext)
+"Chatfield, Jalen",CAR,RD,Right,29,1,9,10,0.26,0,"$3,000,000","$3,000,000",3 yrs,Std (Ext)
+"Skinner, Jeff",SJS,LW,Left,33,6,7,13,0.41,0,"$3,000,000","$3,000,000",1 yrs,Std
+"Evangelista, Luke",NSH,"RW, LW",Right,23,6,25,31,0.7,0,"$3,000,000","$2,250,000",2 yrs,Std (Ext)
+"Olivier, Mathieu",CBJ,RW,Right,28,4,7,11,0.34,0,"$3,000,000","$4,000,000",6 yrs,Std (Ext)
+"Dowd, Nic",WSH,C,Right,35,2,9,11,0.29,0,"$3,000,000","$3,000,000",2 yrs,Std (Ext)
+"Roy, Nicolas",TOR,C,Right,28,4,13,17,0.4,0,"$3,000,000","$2,500,000",5 yrs,Std
+"Hoglander, Nils",VAN,"LW, RW",Left,25,0,0,0,0,0,"$3,000,000","$3,800,000",3 yrs,Std (Ext)
+"Kane, Patrick",DET,"LW, RW",Left,37,8,20,28,0.88,0,"$3,000,000","$3,000,000",1 yrs,Std (Ext)
+"Engvall, Pierre",NYI,LW,Left,29,0,0,0,0,0,"$3,000,000","$3,000,000",7 yrs,Std
+"Laughton, Scott",TOR,"C, LW, RW",Left,31,5,2,7,0.26,0,"$3,000,000","$2,500,000",5 yrs,Std (Ext)
+"Liljegren, Timothy",SJS,RD,Right,26,0,8,8,0.24,0,"$3,000,000","$2,600,000",2 yrs,Std (Ext)
+"van Riemsdyk, Trevor",WSH,RD,Right,34,1,5,6,0.18,0,"$3,000,000","$2,250,000",3 yrs,Std (Ext)
+"Myers, Tyler",VAN,RD,Right,35,1,7,8,0.18,0,"$3,000,000","$2,900,000",3 yrs,Std (Ext)
+"Namestnikov, Vladislav",WPG,C,Left,33,7,2,9,0.21,0,"$3,000,000","$3,000,000",2 yrs,Std (Ext)
+"Joseph, Mathieu",STL,RW,Left,28,2,8,10,0.29,0,"$2,950,000","$3,300,000",4 yrs,Std
+"Newhook, Alex",MTL,"C, LW, RW",Left,24,6,6,12,0.71,0,"$2,900,000","$2,700,000",4 yrs,Std
+"Staal, Jordan",CAR,C,Left,37,10,9,19,0.44,0,"$2,900,000","$2,650,000",4 yrs,Std (Ext)
+"Appleton, Mason",DET,"LW, RW, C",Right,29,5,6,11,0.3,0,"$2,900,000","$3,000,000",2 yrs,Std
+"Sissons, Colton",VGK,"C, LW, RW",Right,32,3,3,6,0.15,0,"$2,857,143","$1,825,000",7 yrs,Std
+"Evans, Jake",MTL,C,Right,29,5,5,10,0.29,0,"$2,850,000","$3,550,000",4 yrs,Std (Ext)
+"Cole, Ian",UTA,LD,Left,36,2,11,13,0.28,0,"$2,800,000","$2,800,000",1 yrs,35+ Contract
+"Peeke, Andrew",BOS,RD,Right,27,4,5,9,0.2,0,"$2,750,000","$2,750,000",3 yrs,Std (Ext)
+"Beauvillier, Anthony",WSH,LW,Left,28,9,6,15,0.33,0,"$2,750,000","$3,125,000",2 yrs,Std (Ext)
+"Soderblom, Arvid",CHI,G,Left,26,0,0,0,0,0.873,"$2,750,000","$3,000,000",2 yrs,Std (Ext)
+"Kulak, Brett",PIT,LD,Left,32,0,2,2,0.06,0,"$2,750,000","$2,250,000",4 yrs,Std
+"Andersen, Frederik",CAR,G,Left,36,0,0,0,0,0.863,"$2,750,000","$2,750,000",1 yrs,Std (Ext)
+"Schenn, Luke",WPG,RD,Right,36,1,4,5,0.17,0,"$2,750,000","$2,750,000",3 yrs,Std
+"Perbix, Nick",NSH,RD,Right,27,3,5,8,0.19,0,"$2,750,000","$2,750,000",2 yrs,Std
+"Varlamov, Semyon",NYI,G,Left,37,0,0,0,0,0,"$2,750,000","$2,750,000",4 yrs,35+ Contract
+"Noesen, Stefan",NJD,RW,Right,32,3,4,7,0.18,0,"$2,750,000","$2,750,000",3 yrs,Std
+"Whitecloud, Zach",VGK,RD,Right,29,2,4,6,0.14,0,"$2,750,000","$2,750,000",6 yrs,Std (Ext)
+"Seeler, Nick",PHI,"LD, RD",Left,32,1,5,6,0.14,0,"$2,700,000","$2,700,000",4 yrs,Std (Ext)
+"Fehervary, Martin",WSH,LD,Left,26,3,13,16,0.35,0,"$2,675,000","$2,075,000",3 yrs,Std
+"Hayton, Barrett",UTA,C,Left,25,4,8,12,0.29,0,"$2,650,000","$2,650,000",2 yrs,Std
+"Amadio, Michael",OTT,"RW, C",Right,29,7,9,16,0.36,0,"$2,600,000","$2,800,000",3 yrs,Std (2-way)
+"Skinner, Stuart",PIT,G,Left,27,0,0,0,0,0.891,"$2,600,000","$3,000,000",3 yrs,Std (Ext)
+"Nedeljkovic, Alex",SJS,G,Left,30,0,1,0,0,0.89,"$2,500,000","$2,500,000",2 yrs,Std (Ext)
+"Mantha, Anthony",PIT,RW,Left,31,14,15,29,0.66,0,"$2,500,000","$2,500,000",1 yrs,Std
+"Stolarz, Anthony",TOR,G,Left,31,0,0,0,0,0.884,"$2,500,000","$2,250,000",2 yrs,Std
+"Tanev, Brandon",UTA,"LW, RW",Left,34,0,2,2,0.06,0,"$2,500,000","$2,750,000",3 yrs,Std
+"Howden, Brett",VGK,"C, RW, LW",Left,27,9,6,15,0.38,0,"$2,500,000","$3,000,000",5 yrs,Std (Ext)
+"Talbot, Cam",DET,G,Left,38,0,1,0,0,0.888,"$2,500,000","$2,500,000",2 yrs,35+ Contract
+"Cizikas, Casey",NYI,"C, LW, RW",Left,34,6,6,12,0.27,0,"$2,500,000","$2,500,000",6 yrs,Std
+"Glass, Cody",NJD,"C, RW",Right,26,9,2,11,0.31,0,"$2,500,000","$2,500,000",2 yrs,Std (Ext)
+"O'Connor, Drew",VAN,LW,Left,27,10,7,17,0.38,0,"$2,500,000","$2,850,000",2 yrs,Std (Ext)
+"Armia, Joel",LAK,RW,Right,32,9,7,16,0.39,0,"$2,500,000","$2,500,000",2 yrs,Std
+"Kolesar, Keegan",VGK,RW,Right,28,1,7,8,0.18,0,"$2,500,000","$2,775,000",3 yrs,Std (Ext)
+"O'Connor, Logan",COL,RW,Right,29,0,0,0,0,0,"$2,500,000","$3,000,000",6 yrs,Std (Ext)
+"Wood, Miles",CBJ,"LW, RW",Left,30,8,4,12,0.38,0,"$2,500,000","$2,500,000",6 yrs,Std
+"Mikkola, Niko",FLA,"RD, LD",Left,29,1,6,7,0.16,0,"$2,500,000","$2,000,000",3 yrs,Std
+"Hathaway, Garnet",PHI,RW,Right,34,1,0,1,0.03,0,"$2,400,000","$2,700,000",2 yrs,Std (Ext)
+"Gourde, Yanni",TBL,"C, RW",Left,34,6,10,16,0.36,0,"$2,333,333","$3,010,000",6 yrs,Std (Ext)
+"Drysdale, Jamie",PHI,RD,Right,23,3,15,18,0.44,0,"$2,300,000","$2,300,000",3 yrs,Std
+"Holloway, Dylan",STL,LW,Left,24,8,9,17,0.52,0,"$2,290,457","$2,290,457",2 yrs,Std
+"Forsberg, Anton",LAK,G,Left,33,0,0,0,0,0.901,"$2,250,000","$2,250,000",2 yrs,Std
+"Sillinger, Cole",CBJ,"C, RW",Left,22,5,15,20,0.45,0,"$2,250,000","$2,250,000",2 yrs,Std
+"Heinen, Danton",CBJ,"LW, RW",Left,30,1,1,2,0.15,0,"$2,250,000","$2,000,000",2 yrs,Std
+"Tsyplakov, Maxim",NYI,RW,Left,27,1,0,1,0.04,0,"$2,250,000","$2,250,000",2 yrs,Std (Ext)
+"Schneider, Braden",NYR,RD,Right,24,2,6,8,0.17,0,"$2,200,000","$2,640,000",2 yrs,Std (2-way)
+"Timmins, Conor",BUF,RD,Right,27,0,6,6,0.18,0,"$2,200,000","$2,200,000",2 yrs,Std (Ext)
+"Wallstedt, Jesper",MIN,G,Left,23,0,0,0,0,0.923,"$2,200,000","$2,400,000",2 yrs,Std (Ext)
+"Husso, Ville",ANA,G,Left,30,0,0,0,0,0.884,"$2,200,000","$2,200,000",2 yrs,Std (Ext)
+"Texier, Alexandre",MTL,"RW, LW",Left,26,0,1,1,0.13,0,"$2,100,000","$2,100,000",2 yrs,Std (Ext)
+"Jarnkrok, Calle",TOR,"RW, LW, C",Right,34,5,0,5,0.19,0,"$2,100,000","$2,100,000",4 yrs,Std
+"McMichael, Connor",WSH,"LW, RW, C",Left,24,6,21,27,0.59,0,"$2,100,000","$2,100,000",2 yrs,Std (Ext)
+"Gaudreau, Frederick",SEA,C,Right,32,4,8,12,0.39,0,"$2,100,000","$1,770,000",5 yrs,Std (Ext)
+"Steel, Sam",DAL,"LW, C",Left,27,7,12,19,0.41,0,"$2,100,000","$2,300,000",2 yrs,Std (Ext)
+"Chinakhov, Yegor",PIT,"RW, LW",Left,24,3,3,6,0.21,0,"$2,100,000","$2,100,000",2 yrs,Std (Ext)
+"Evans, Ryker",SEA,"LD, RD",Left,24,3,7,10,0.33,0,"$2,050,000","$2,100,000",2 yrs,Std (Ext)
+"Gaudette, Adam",SJS,"C, RW",Right,29,10,7,17,0.47,0,"$2,000,000","$2,000,000",2 yrs,Std
+"Saad, Brandon",VGK,LW,Left,33,2,5,7,0.18,0,"$2,000,000","$2,000,000",1 yrs,Std (Ext)
+"Hart, Carter",VGK,G,Left,27,0,0,0,0,0.871,"$2,000,000","$2,225,000",2 yrs,Std (Ext)
+"Giroux, Claude",OTT,RW,Right,38,9,23,32,0.73,0,"$2,000,000","$2,000,000",1 yrs,Std (Ext)
+"Perry, Corey",LAK,"RW, LW",Right,40,10,13,23,0.62,0,"$2,000,000","$2,000,000",1 yrs,Std
+"Forbort, Derek",VAN,"LD, RD",Left,33,0,0,0,0,0,"$2,000,000","$2,000,000",1 yrs,Std (Ext)
+"Gustafsson, Erik",DET,"LD, RD",Left,33,0,0,0,0,0,"$2,000,000","$2,000,000",2 yrs,Std
+"Lauzon, Jeremy",VGK,"LD, RD",Left,28,0,7,7,0.23,0,"$2,000,000","$2,000,000",4 yrs,Std (Ext)
+"Toews, Jonathan",WPG,C,Left,37,5,10,15,0.34,0,"$2,000,000","$2,000,000",1 yrs,35+ Contract
+"Valimaki, Juuso",CAR,"LD, RD",Left,27,0,0,0,0,0,"$2,000,000","$2,000,000",2 yrs,Std (Ext)
+"Stenlund, Kevin",UTA,"C, RW",Right,29,3,7,10,0.22,0,"$2,000,000","$2,000,000",2 yrs,Std
+"Sturm, Nico",MIN,"C, RW",Left,30,3,5,8,0.32,0,"$2,000,000","$2,000,000",2 yrs,Std
+"Acciari, Noel",PIT,"RW, C",Right,34,4,6,10,0.32,0,"$2,000,000","$1,500,000",3 yrs,Std
+"Kochetkov, Pyotr",CAR,G,Left,26,0,0,0,0,0.899,"$2,000,000","$1,750,000",4 yrs,Std (Ext)
+"Faksa, Radek",DAL,C,Left,32,2,14,16,0.36,0,"$2,000,000","$2,250,000",3 yrs,Std
+"Smith, Reilly",VGK,RW,Left,34,8,5,13,0.33,0,"$2,000,000","$2,000,000",1 yrs,Std (Ext)
+"Lomberg, Ryan",CGY,LW,Left,31,3,3,6,0.15,0,"$2,000,000","$2,000,000",2 yrs,Std
+"Lafferty, Sam",CHI,"RW, C",Right,30,1,1,2,0.12,0,"$2,000,000","$2,000,000",2 yrs,Std
+"Desharnais, Vincent",SJS,RD,Right,29,0,2,2,0.1,0,"$2,000,000","$1,725,000",2 yrs,Std
+"Carrier, William",CAR,"RW, LW",Left,31,5,5,10,0.26,0,"$2,000,000","$2,500,000",6 yrs,Std
+"Askarov, Yaroslav",SJS,G,Right,23,0,0,0,0,0.891,"$2,000,000","$1,900,000",2 yrs,Std (Ext)
+"Ingram, Connor",EDM,G,Left,28,0,1,0,0,0.904,"$1,950,000","$2,150,000",3 yrs,Std (Ext)
+"Poehling, Ryan",ANA,"C, LW",Left,27,3,12,15,0.39,0,"$1,900,000","$1,900,000",2 yrs,Std (Ext)
+"Milano, Sonny",WSH,LW,Left,29,4,3,7,0.27,0,"$1,900,000","$1,450,000",3 yrs,Std (Ext)
+"Lizotte, Blake",PIT,"C, RW",Left,28,5,5,10,0.29,0,"$1,850,000","$1,850,000",2 yrs,Std
+"Duhaime, Brandon",WSH,RW,Left,28,4,2,6,0.13,0,"$1,850,000","$1,700,000",2 yrs,Std
+"Barron, Morgan",WPG,"RW, C, LW",Left,27,7,7,14,0.39,0,"$1,850,000","$1,700,000",2 yrs,Std (Ext)
+"Kuraly, Sean",BOS,"C, RW",Left,32,4,9,13,0.28,0,"$1,850,000","$2,000,000",2 yrs,Std
+"Dorofeyev, Pavel",VGK,"LW, RW",Left,25,17,16,33,0.75,0,"$1,835,000","$1,500,000",2 yrs,Std
+"Berggren, Jonatan",STL,"RW, LW",Left,25,2,4,6,0.4,0,"$1,825,000","$1,825,000",1 yrs,Std (Ext)
+"Robertson, Nicholas",TOR,"LW, C",Left,24,10,12,22,0.51,0,"$1,825,000","$1,825,000",1 yrs,Std (Ext)
+"Grundstrom, Carl",PHI,RW,Left,28,7,1,8,0.44,0,"$1,800,000","$1,800,000",2 yrs,Std
+"Allen, Jake",NJD,G,Left,35,0,0,0,0,0.908,"$1,800,000","$2,250,000",5 yrs,Std (Ext)
+"Danforth, Justin",BUF,"C, RW",Right,32,0,0,0,0,0,"$1,800,000","$1,800,000",2 yrs,Std
+"Johnson, Kent",CBJ,"RW, LW, C",Left,23,4,8,12,0.27,0,"$1,800,000","$1,800,000",3 yrs,Std
+"Blueger, Teddy",VAN,C,Left,31,1,0,1,0.5,0,"$1,800,000","$1,650,000",2 yrs,Std (Ext)
+"Bean, Jake",CGY,LD,Left,27,1,1,2,0.13,0,"$1,750,000","$1,750,000",2 yrs,Std
+"Hanley, Joel",CGY,"LD, RD",Left,34,0,6,6,0.14,0,"$1,750,000","$1,750,000",2 yrs,Std (Ext)
+"Bjugstad, Nick",STL,"RW, C",Right,33,4,1,5,0.2,0,"$1,750,000","$1,750,000",2 yrs,Std
+"Deslauriers, Nicolas",PHI,"LW, RW",Left,34,0,0,0,0,0,"$1,750,000","$1,500,000",4 yrs,Std
+"Tomasino, Philip",PHI,RW,Right,24,0,1,1,0.11,0,"$1,750,000","$1,750,000",1 yrs,Std (Ext)
+"DeAngelo, Tony",NYI,RD,Right,30,2,17,19,0.42,0,"$1,750,000","$1,750,000",1 yrs,Std (Ext)
+"Drury, Jack",COL,C,Left,25,7,8,15,0.33,0,"$1,725,000","$1,675,000",2 yrs,Std
+"Toropchenko, Alexey",STL,"RW, LW",Left,26,2,4,6,0.2,0,"$1,700,000","$1,700,000",1 yrs,Std (Ext)
+"Robinson, Eric",CAR,"LW, RW",Left,30,9,5,14,0.35,0,"$1,700,000","$1,700,000",4 yrs,Std (Ext)
+"Kaiser, Wyatt",CHI,"RD, LD",Left,23,4,6,10,0.22,0,"$1,700,000","$1,700,000",2 yrs,Std (Ext)
+"Chisholm, Declan",WSH,"LD, RD",Left,26,0,3,3,0.18,0,"$1,600,000","$1,600,000",2 yrs,Std (Ext)
+"Kleven, Tyler",OTT,LD,Left,24,0,6,6,0.15,0,"$1,600,000","$1,500,000",2 yrs,Std (Ext)
+"Olofsson, Victor",COL,LW,Left,30,8,13,21,0.47,0,"$1,575,000","$1,575,000",1 yrs,Std
+"Kastelic, Mark",BOS,C,Right,26,6,7,13,0.28,0,"$1,566,667","$1,300,000",3 yrs,Std (2-way)
+"Quick, Jonathan",NYR,G,Left,39,0,0,0,0,0.898,"$1,550,000","$1,550,000",1 yrs,Std (Ext)
+"Holmberg, Pontus",TBL,"RW, C",Left,26,7,7,14,0.38,0,"$1,550,000","$1,550,000",2 yrs,Std
+"Vaakanainen, Urho",NYR,LD,Left,27,0,3,3,0.15,0,"$1,550,000","$1,650,000",2 yrs,Std (Ext)
+"Lyon, Alex",BUF,G,Left,33,0,1,0,0,0.906,"$1,500,000","$1,500,000",2 yrs,Std
+"Brink, Bobby",PHI,RW,Right,24,11,9,20,0.49,0,"$1,500,000","$1,500,000",2 yrs,Std
+"Miller, Colin",WPG,RD,Right,33,0,1,1,0.07,0,"$1,500,000","$1,500,000",2 yrs,Std
+"Roslovic, Jack",EDM,"LW, RW, C",Right,28,12,8,20,0.61,0,"$1,500,000","$1,500,000",1 yrs,Std
+"Boqvist, Jesper",FLA,"LW, RW, C",Left,27,3,4,7,0.16,0,"$1,500,000","$1,500,000",2 yrs,Std (Ext)
+"Spence, Jordan",OTT,RD,Right,24,2,12,14,0.4,0,"$1,500,000","$1,700,000",2 yrs,Std
+"Brazeau, Justin",PIT,"RW, LW",Right,27,12,8,20,0.67,0,"$1,500,000","$1,500,000",2 yrs,Std
+"Sherwood, Kiefer",VAN,"LW, RW",Right,30,17,6,23,0.52,0,"$1,500,000","$1,300,000",2 yrs,Std
+"Sundqvist, Oskar",STL,C,Right,31,3,10,13,0.36,0,"$1,500,000","$1,500,000",2 yrs,Std (Ext)
+"Wedgewood, Scott",COL,G,Left,33,0,1,0,0,0.917,"$1,500,000","$1,500,000",2 yrs,Std
+"Raddysh, Taylor",NYR,"RW, LW",Right,27,7,4,11,0.25,0,"$1,500,000","$1,500,000",2 yrs,Std
+"Vanecek, Vitek",UTA,G,Left,30,0,1,0,0,0.883,"$1,500,000","$1,500,000",1 yrs,Std
+"Janmark, Mattias",EDM,"C, LW",Left,33,1,6,7,0.23,0,"$1,450,000","$1,450,000",3 yrs,Std
+"Eyssimont, Michael",BOS,"LW, RW, C",Left,29,6,8,14,0.35,0,"$1,450,000","$1,450,000",2 yrs,Std
+"Krebs, Peyton",BUF,"C, RW, LW",Left,24,3,13,16,0.36,0,"$1,450,000","$1,450,000",2 yrs,Std (2-way)
+"Ersson, Samuel",PHI,G,Left,26,0,0,0,0,0.858,"$1,450,000","$1,600,000",2 yrs,Std (2-way)
+"Struble, Jayden",MTL,"RD, LD",Left,24,0,6,6,0.17,0,"$1,412,500","$1,600,000",2 yrs,Std (Ext)
+"Kesselring, Michael",BUF,RD,Right,26,0,0,0,0,0,"$1,400,000","$1,400,000",2 yrs,Std (Ext)
+"Malinski, Sam",COL,RD,Right,27,3,20,23,0.51,0,"$1,400,000","$1,400,000",1 yrs,Std (Ext)
+"Malenstyn, Beck",BUF,LW,Left,27,3,4,7,0.16,0,"$1,350,000","$1,350,000",2 yrs,Std
+"McMann, Bobby",TOR,"LW, RW, C",Left,29,14,10,24,0.55,0,"$1,350,000","$1,350,000",2 yrs,Std (Ext)
+"Reaves, Ryan",SJS,"RW, C, LW",Right,38,3,0,3,0.08,0,"$1,350,000","$1,350,000",3 yrs,35+ Contract
+"Benoit, Simon",TOR,"LD, RD",Left,27,0,3,3,0.07,0,"$1,350,000","$1,350,000",3 yrs,Std (Ext)
+"Lorentz, Steven",TOR,"LW, RW, C",Left,29,4,8,12,0.32,0,"$1,350,000","$1,350,000",3 yrs,Std (Ext)
+"Xhekaj, Arber",MTL,"LD, RD",Left,24,1,1,2,0.05,0,"$1,300,000","$1,300,000",2 yrs,Std
+"Lundestrom, Isac",CBJ,C,Left,26,1,4,5,0.14,0,"$1,300,000","$1,300,000",2 yrs,Std
+"Kapanen, Kasperi",EDM,"RW, LW, C",Right,29,1,5,6,0.6,0,"$1,300,000","$1,300,000",1 yrs,Std (Ext)
+"Dellandrea, Ty",SJS,"C, LW",Right,25,2,9,11,0.26,0,"$1,300,000","$1,300,000",2 yrs,Std
+"Emberson, Ty",EDM,"RD, LD",Right,25,1,7,8,0.2,0,"$1,300,000","$1,300,000",2 yrs,Std (Ext)
+"Klapka, Adam",CGY,RW,Right,25,4,5,9,0.2,0,"$1,250,000","$1,250,000",2 yrs,Std (2-way)
+"Miromanov, Daniil",CGY,RD,Right,28,0,0,0,0,0,"$1,250,000","$1,250,000",2 yrs,Std (Ext)
+"Kiviranta, Joel",COL,LW,Left,29,1,3,4,0.19,0,"$1,250,000","$1,250,000",1 yrs,Std
+"Johansson, Jonas",TBL,G,Left,30,0,0,0,0,0.896,"$1,250,000","$1,250,000",2 yrs,Std (Ext)
+"Parssinen, Juuso",NYR,"C, RW, LW",Left,24,2,1,3,0.21,0,"$1,250,000","$1,200,000",2 yrs,Std (Ext)
+"Eller, Lars",OTT,C,Left,36,2,4,6,0.2,0,"$1,250,000","$1,250,000",1 yrs,Std
+"Stanley, Logan",WPG,LD,Left,27,7,7,14,0.33,0,"$1,250,000","$1,500,000",2 yrs,Std (2-way)
+"Benning, Matt",TOR,RD,Right,31,0,0,0,0,0,"$1,250,000","$1,250,000",4 yrs,Std
+"Lundkvist, Nils",DAL,RD,Right,25,2,3,5,0.26,0,"$1,250,000","$1,250,000",1 yrs,Std (Ext)
+"Kartye, Tye",SEA,LW,Left,24,2,5,7,0.19,0,"$1,250,000","$1,250,000",2 yrs,Std (Ext)
+"Bogosian, Zach",MIN,RD,Right,35,1,3,4,0.17,0,"$1,250,000","$1,250,000",2 yrs,Std (Ext)
+"Goncalves, Gage",TBL,"LW, RW, C",Left,24,6,9,15,0.38,0,"$1,200,000","$1,100,000",2 yrs,Std (Ext)
+"Reichel, Lukas",VAN,"C, LW",Left,23,2,2,4,0.8,0,"$1,200,000","$1,300,000",2 yrs,Std (2-way)
+"Kurashev, Philipp",SJS,"RW, C, LW",Left,26,6,9,15,0.48,0,"$1,200,000","$1,200,000",1 yrs,Std
+"Pachal, Brayden",CGY,RD,Right,26,0,3,3,0.13,0,"$1,187,500","$1,187,500",2 yrs,Std (Ext)
+"Kulikov, Dmitry",FLA,"LD, RD",Left,35,0,0,0,0,0,"$1,150,000","$1,270,000",4 yrs,Std
+"Davies, Jeremy",VGK,LD,Left,29,0,0,0,0,0,"$1,150,000","$1,150,000",2 yrs,Std
+"Barron, Justin",NSH,"RD, LD",Right,24,0,4,4,0.19,0,"$1,150,000","$1,200,000",2 yrs,Std (2-way)
+"Kahkonen, Kaapo",MTL,G,Left,29,0,0,0,0,0,"$1,150,000","$1,150,000",1 yrs,Std
+"MacDermid, Kurtis",OTT,LW,Left,31,0,1,1,0.06,0,"$1,150,000","$1,200,000",3 yrs,Std (Ext)
+"Johansson, Albert",DET,"RD, LD",Left,25,1,6,7,0.15,0,"$1,125,000","$1,100,000",2 yrs,Std (Ext)
+"Soderblom, Elmer",DET,LW,Left,24,2,1,3,0.11,0,"$1,125,000","$1,100,000",2 yrs,Std (Ext)
+"Dewar, Connor",PIT,"LW, RW, C",Left,26,8,8,16,0.36,0,"$1,100,000","$1,100,000",1 yrs,Std (Ext)
+"Kampf, David",VAN,C,Left,31,2,1,3,0.13,0,"$1,100,000","$1,100,000",1 yrs,Std
+"Helleson, Drew",ANA,RD,Right,24,2,7,9,0.23,0,"$1,100,000","$1,100,000",2 yrs,Std (2-way)
+"Heineman, Emil",NYI,"LW, RW",Left,24,13,7,20,0.44,0,"$1,100,000","$1,100,000",2 yrs,Std (Ext)
+"Burroughs, Kyle",LAK,"RD, LD",Right,30,0,0,0,0,0,"$1,100,000","$1,100,000",3 yrs,Std
+"Reilly, Mike",CAR,"LD, RD",Left,32,1,5,6,0.22,0,"$1,100,000","$1,100,000",1 yrs,Std
+"Johnston, Ross",ANA,LW,Left,31,2,10,12,0.28,0,"$1,100,000","$1,100,000",4 yrs,Std (Ext)
+"Tarasov, Daniil",FLA,G,Left,26,0,0,0,0,0.904,"$1,050,000","$1,050,000",1 yrs,Std (Ext)
+"Merilainen, Leevi",OTT,G,Left,23,0,0,0,0,0.866,"$1,050,000","$1,050,000",1 yrs,Std (Ext)
+"Burns, Brent",COL,RD,Right,40,8,15,23,0.51,0,"$1,000,000","$1,000,000",1 yrs,Std
+"Pickard, Calvin",EDM,G,Left,33,0,0,0,0,0.871,"$1,000,000","$1,000,000",2 yrs,Std (Ext)
+"DeSmith, Casey",DAL,G,Left,34,0,0,0,0,0.911,"$1,000,000","$1,000,000",3 yrs,Std
+"Koepke, Cole",WPG,LW,Left,27,3,6,9,0.31,0,"$1,000,000","$1,000,000",1 yrs,Std
+"Smith, Cole",NSH,"RW, LW",Left,30,5,2,7,0.27,0,"$1,000,000","$1,000,000",2 yrs,Std (Ext)
+"Rittich, David",NYI,G,Left,33,0,0,0,0,0.91,"$1,000,000","$1,000,000",1 yrs,Std
+"Zamula, Egor",CBJ,"LD, RD",Left,25,0,1,1,0.08,0,"$1,000,000","$1,000,000",1 yrs,Std
+"Dadonov, Evgenii",NJD,"RW, LW",Left,36,0,0,0,0,0,"$1,000,000","$1,000,000",1 yrs,Std
+"Thrun, Henry",TOR,LD,Left,24,0,0,0,0,0,"$1,000,000","$1,025,000",2 yrs,Std (2-way)
+"van Riemsdyk, James",DET,LW,Left,36,12,7,19,0.5,0,"$1,000,000","$1,000,000",1 yrs,Std
+"Benn, Jamie",DAL,LW,Left,36,7,7,14,0.58,0,"$1,000,000","$1,000,000",1 yrs,Std (Ext)
+"Brown, Josh",EDM,"RD, LD",Right,31,0,0,0,0,0,"$1,000,000","$1,000,000",3 yrs,Std
+"O'Brien, Liam",UTA,"RW, LW, C",Left,31,2,1,3,0.13,0,"$1,000,000","$1,000,000",3 yrs,Std (Ext)
+"Pospisil, Martin",CGY,"RW, LW, C",Left,26,0,0,0,0,0,"$1,000,000","$1,000,000",2 yrs,Std (Ext)
+"Grzelcyk, Matt",CHI,LD,Left,32,0,11,11,0.24,0,"$1,000,000","$1,000,000",1 yrs,Std (Ext)
+"Murray, Matt",SEA,G,Left,31,0,0,0,0,0.922,"$1,000,000","$1,000,000",1 yrs,Std
+"Jones, Max",EDM,LW,Left,27,1,1,2,0.25,0,"$1,000,000","$1,000,000",2 yrs,Std
+"Wotherspoon, Parker",PIT,"LD, RD",Left,28,2,13,15,0.34,0,"$1,000,000","$1,000,000",2 yrs,Std
+"Carrick, Sam",NYR,C,Right,33,2,6,8,0.17,0,"$1,000,000","$1,000,000",3 yrs,Std
+"Mukhamadullin, Shakir",SJS,"RD, LD",Left,24,2,4,6,0.26,0,"$1,000,000","$1,000,000",1 yrs,Std (Ext)
+"Pearson, Tanner",WPG,LW,Left,33,6,3,9,0.24,0,"$1,000,000","$1,000,000",1 yrs,Std
+"Hamonic, Travis",DET,RD,Right,35,0,1,1,0.05,0,"$1,000,000","$1,000,000",1 yrs,Std
+"Podkolzin, Vasily",EDM,"RW, LW",Left,24,10,9,19,0.41,0,"$1,000,000","$1,000,000",2 yrs,Std (Ext)
+"Edstrom, Adam",NYR,"RW, LW, C",Left,25,2,2,4,0.17,0,"$975,000","$975,000",2 yrs,Std (Ext)
+"Frondell, Anton",CHI,C,Left,18,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Levshunov, Artyom",CHI,RD,Right,20,2,19,21,0.48,0,"$975,000","$975,000",3 yrs,ELC
+"Leppanen, Atro",EDM,LD,Left,27,0,0,0,0,0,"$975,000","$975,000",1 yrs,ELC
+"Hutton, Ben",VGK,LD,Left,32,6,7,13,0.35,0,"$975,000","$975,000",2 yrs,Std (Ext)
+"Kindel, Benjamin",PIT,C,Right,18,8,11,19,0.46,0,"$975,000","$975,000",3 yrs,ELC
+"Martin, Brady",NSH,C,Right,18,0,1,1,0.33,0,"$975,000","$975,000",3 yrs,ELC
+"Cootes, Braeden",VAN,C,Right,18,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Bear, Carter",DET,LW,Left,19,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Raddysh, Darren",TBL,RD,Right,29,12,27,39,1.03,0,"$975,000","$836,000",2 yrs,Std (Ext)
+"Scott, Harrison",DAL,C,Left,25,0,0,0,0,0,"$975,000","$975,000",1 yrs,ELC
+"Nabokov, Ilya",COL,G,Left,22,0,0,0,0,0,"$975,000","$975,000",2 yrs,ELC
+"Christiansen, Jake",CBJ,"LD, RD",Left,26,0,1,1,0.04,0,"$975,000","$950,000",2 yrs,Std (Ext)
+"O'Brien, Jake",SEA,C,Right,18,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Samanski, Josh",EDM,C,Left,23,0,0,0,0,0,"$975,000","$975,000",2 yrs,ELC
+"Carbonneau, Justin",STL,RW,Right,19,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Dorwart, Karsen",PHI,"C, LW",Left,23,0,0,0,0,0,"$975,000","$975,000",2 yrs,ELC
+"Lakovic, Lynden",WSH,LW,Left,19,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Celebrini, Macklin",SJS,C,Left,19,24,46,70,1.56,0,"$975,000","$975,000",3 yrs,ELC
+"Rempe, Matt",NYR,"RW, C",Right,23,1,0,1,0.05,0,"$975,000","$975,000",2 yrs,Std (Ext)
+"Schaefer, Matthew",NYI,LD,Left,18,12,17,29,0.64,0,"$975,000","$975,000",3 yrs,ELC
+Maxim Shabanov,NYI,RW,Left,25,4,11,15,0.47,0,"$975,000","$975,000",1 yrs,ELC
+"Misa, Michael",SJS,C,Left,18,1,2,3,0.38,0,"$975,000","$975,000",3 yrs,ELC
+"Postava, Michal",DET,G,Left,23,0,0,0,0,0,"$975,000","$975,000",2 yrs,ELC
+"Gastrin, Milton",WSH,C,Left,18,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Beck, Noah",SJS,LD,Left,24,0,0,0,0,0,"$975,000","$975,000",1 yrs,ELC
+"Mrtka, Radim",BUF,RD,Right,18,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Berezhnoy, Stanislav",CHI,G,Left,22,0,0,0,0,0,"$975,000","$975,000",2 yrs,ELC
+"Connelly, Trevor",VGK,LW,Left,19,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Taylor, Trey",DAL,LD,Left,23,0,0,0,0,0,"$975,000","$975,000",2 yrs,ELC
+"Kopff, Tyler",BUF,C,Left,22,0,0,0,0,0,"$975,000","$975,000",2 yrs,ELC
+"Eklund, Victor",NYI,RW,Right,19,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Cihar, Vojtech",LAK,LW,Left,18,0,0,0,0,0,"$975,000","$975,000",3 yrs,ELC
+"Buium, Zeev",VAN,LD,Left,20,3,11,14,0.45,0,"$966,500","$975,000",3 yrs,ELC
+"Dobes, Jakub",MTL,G,Left,24,0,0,0,0,0.888,"$965,000","$1,030,000",2 yrs,Std (Ext)
+"Wutzke, Chase",MIN,G,Left,19,0,0,0,0,0,"$962,500","$937,500",3 yrs,ELC
+"Fantilli, Adam",CBJ,C,Left,21,12,16,28,0.62,0,"$950,000","$950,000",3 yrs,ELC
+"Bump, Alex",PHI,LW,Left,22,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Duda, Artem",UTA,LD,Left,21,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Steeves, Ben",FLA,LW,Left,23,0,0,0,0,0,"$950,000","$950,000",2 yrs,ELC
+"Bedard, Connor",CHI,"C, RW",Right,20,19,27,46,1.39,0,"$950,000","$950,000",3 yrs,ELC
+"Black, Cooper",FLA,G,Left,24,0,0,0,0,0,"$950,000","$950,000",2 yrs,ELC
+"Gauthier, Cutter",ANA,LW,Left,21,20,20,40,0.89,0,"$950,000","$950,000",3 yrs,ELC
+"Bancroft, Dalton",BOS,RW,Right,24,0,0,0,0,0,"$950,000","$950,000",1 yrs,ELC
+"But, Danil",UTA,LW,Right,20,2,2,4,0.21,0,"$950,000","$950,000",3 yrs,ELC
+"Yurov, Danila",MIN,RW,Left,22,6,10,16,0.4,0,"$950,000","$950,000",3 yrs,ELC
+"Simashev, Dmitriy",UTA,LD,Left,20,0,1,1,0.04,0,"$950,000","$950,000",3 yrs,ELC
+"Nazar, Frank",CHI,C,Right,21,6,15,21,0.64,0,"$950,000","$950,000",3 yrs,ELC
+"Brindley, Gavin",COL,C,Right,21,5,6,11,0.34,0,"$950,000","$950,000",3 yrs,ELC
+"Fleury, Haydn",WPG,"LD, RD",Left,29,0,0,0,0,0,"$950,000","$1,000,000",2 yrs,Std (Ext)
+"Brzustewicz, Hunter",CGY,"LD, RD",Right,21,0,1,1,0.08,0,"$950,000","$950,000",3 yrs,ELC
+"McDonald, Hunter",PHI,LD,Left,23,0,0,0,0,0,"$950,000","$950,000",2 yrs,ELC
+"Howard, Isaac",EDM,LW,Left,21,2,1,3,0.14,0,"$950,000","$950,000",3 yrs,ELC
+"Miroshnichenko, Ivan",WSH,LW,Right,21,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Prosvetov, Ivan",CGY,G,Left,26,0,0,0,0,0,"$950,000","$950,000",1 yrs,Std
+"Devine, Jack",FLA,RW,Right,22,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Snuggerud, Jimmy",STL,"RW, LW",Right,21,6,8,14,0.41,0,"$950,000","$950,000",3 yrs,ELC
+"Hutson, Lane",MTL,"LD, RD",Left,21,8,37,45,0.98,0,"$950,000","$950,000",3 yrs,ELC
+"Hameenaho, Lenni",NJD,RW,Right,21,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Carlsson, Leo",ANA,"C, RW",Left,21,18,26,44,1,0,"$950,000","$950,000",3 yrs,ELC
+"Cooley, Logan",UTA,"C, LW",Left,21,14,9,23,0.79,0,"$950,000","$950,000",3 yrs,ELC
+"Wood, Matthew",NSH,RW,Right,20,8,6,14,0.39,0,"$950,000","$950,000",3 yrs,ELC
+"Michkov, Matvei",PHI,"LW, RW",Left,21,9,14,23,0.53,0,"$950,000","$950,000",3 yrs,ELC
+"Bourque, Mavrik",DAL,"C, RW, LW",Right,24,7,8,15,0.33,0,"$950,000","$950,000",1 yrs,Std (Ext)
+"Diotte, Mikael",NJD,RD,Right,22,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Hovorka, Mikulas",FLA,RD,Right,24,0,0,0,0,0,"$950,000","$950,000",2 yrs,ELC
+"McGroarty, Rutger",PIT,RW,Left,21,2,1,3,0.19,0,"$950,000","$950,000",3 yrs,ELC
+"Greene, Ryan",CHI,C,Right,22,5,12,17,0.37,0,"$950,000","$950,000",3 yrs,ELC
+"Leonard, Ryan",WSH,RW,Right,20,9,19,28,0.72,0,"$950,000","$950,000",3 yrs,ELC
+"Casey, Seamus",NJD,RD,Right,22,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Halliday, Stephen",OTT,C,Left,23,0,6,6,0.33,0,"$950,000","$950,000",2 yrs,ELC
+"Willander, Tom",VAN,RD,Right,20,2,10,12,0.34,0,"$950,000","$950,000",3 yrs,ELC
+"Jugnauth, Tyson",SEA,LD,Left,21,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Rohrer, Vinzenz",MTL,C,Right,21,0,0,0,0,0,"$950,000","$950,000",3 yrs,ELC
+"Smith, Will",SJS,"RW, LW, C",Right,20,12,17,29,0.88,0,"$950,000","$950,000",3 yrs,ELC
+"Benson, Zach",BUF,LW,Left,20,5,15,20,0.65,0,"$950,000","$950,000",3 yrs,ELC
+"Jiricek, Adam",STL,RD,Right,19,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Sennecke, Beckett",ANA,RW,Right,19,14,20,34,0.76,0,"$942,500","$975,000",3 yrs,ELC
+"Catton, Berkly",SEA,C,Left,19,4,5,9,0.29,0,"$942,500","$975,000",3 yrs,ELC
+"Yakemchuk, Carter",OTT,RD,Right,20,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Beaudoin, Cole",UTA,C,Left,19,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Hemming, Emil",DAL,RW,Right,19,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Luchanko, Jett",PHI,C,Right,19,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Helenius, Konsta",BUF,C,Right,19,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Greentree, Liam",LAK,RW,Left,20,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Vanacker, Marek",CHI,LW,Left,19,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Gridin, Matvei",CGY,RW,Left,19,1,0,1,0.25,0,"$942,500","$975,000",3 yrs,ELC
+"Brandsegg-Nygard, Michael",DET,RW,Right,20,0,1,1,0.11,0,"$942,500","$975,000",3 yrs,ELC
+"Dickinson, Sam",SJS,LD,Left,19,1,4,5,0.14,0,"$942,500","$975,000",3 yrs,ELC
+"Solberg, Stian",ANA,LD,Left,20,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Parascak, Terik",WSH,RW,Right,19,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Iginla, Tij",UTA,C,Left,19,0,0,0,0,0,"$942,500","$975,000",3 yrs,ELC
+"Parekh, Zayne",CGY,RD,Right,19,0,1,1,0.09,0,"$942,500","$975,000",3 yrs,ELC
+"Lund, Cameron",SJS,"RW, LW, C",Right,21,0,0,0,0,0,"$941,667","$950,000",3 yrs,ELC
+"Graf, Collin",SJS,RW,Right,23,12,12,24,0.55,0,"$941,667","$950,000",3 yrs,ELC
+"Perreault, Gabe",NYR,RW,Left,20,1,4,5,0.36,0,"$941,667","$950,000",3 yrs,ELC
+"Moore, Oliver",CHI,"C, LW, RW",Left,20,5,9,14,0.41,0,"$941,667","$950,000",3 yrs,ELC
+"Rinzel, Sam",CHI,"LD, RD",Right,21,1,7,8,0.29,0,"$941,667","$950,000",3 yrs,ELC
+"Pickford, Bryce",MTL,D,Right,19,0,0,0,0,0,"$940,833","$872,500",3 yrs,ELC
+"Demidov, Ivan",MTL,RW,Left,20,10,29,39,0.85,0,"$940,833","$975,000",3 yrs,ELC
+"Miettinen, Julius",SEA,C,Left,19,0,0,0,0,0,"$940,833","$872,500",3 yrs,ELC
+"Villeneuve, Nathan",SEA,C,Left,19,0,0,0,0,0,"$940,833","$872,500",3 yrs,ELC
+"Sahlin Wallenius, Leo",SJS,LD,Left,19,0,0,0,0,0,"$940,000","$897,500",3 yrs,ELC
+"Chernyshov, Igor",SJS,LW,Right,20,3,6,9,0.75,0,"$934,167","$950,000",3 yrs,ELC
+"Czata, Ethan",TBL,C,Left,18,0,0,0,0,0,"$931,667","$872,500",3 yrs,ELC
+"Battaglia, Jacob",CGY,RW,Left,19,0,0,0,0,0,"$931,667","$897,500",3 yrs,ELC
+"Fischer, Lukas",STL,LD,Left,19,0,0,0,0,0,"$931,667","$872,500",3 yrs,ELC
+"Danford, Ben",TOR,RD,Right,19,0,0,0,0,0,"$931,500","$957,000",3 yrs,ELC
+"O'Reilly, Sam",TBL,RW,Right,19,0,0,0,0,0,"$931,500","$957,000",3 yrs,ELC
+"Kolosov, Aleksei",PHI,G,Left,24,0,0,0,0,0.929,"$925,000","$925,000",3 yrs,ELC
+"Nikishin, Alexander",CAR,LD,Left,24,5,13,18,0.4,0,"$925,000","$925,000",2 yrs,ELC
+"Gritsyuk, Arseni",NJD,RW,Left,24,8,10,18,0.43,0,"$925,000","$925,000",1 yrs,ELC
+"Ceulemans, Corson",CBJ,RD,Right,22,0,0,0,0,0,"$925,000","$925,000",3 yrs,ELC
+"Commesso, Drew",CHI,G,Left,23,0,0,0,0,0.917,"$925,000","$925,000",3 yrs,ELC
+"Edwards, Ethan",NJD,LD,Left,23,0,0,0,0,0,"$925,000","$925,000",2 yrs,ELC
+"Svechkov, Fedor",NSH,"C, LW",Left,22,2,7,9,0.21,0,"$925,000","$925,000",3 yrs,ELC
+"Moore, Ian",ANA,RD,Right,24,2,5,7,0.23,0,"$925,000","$925,000",2 yrs,ELC
+"Peart, Jack",MIN,LD,Left,22,0,0,0,0,0,"$925,000","$925,000",3 yrs,ELC
+"Hallum, Jackson",VGK,LW,Left,23,0,0,0,0,0,"$925,000","$925,000",2 yrs,ELC
+"LaCombe, Jackson",ANA,LD,Left,25,6,22,28,0.62,0,"$925,000","$925,000",2 yrs,Std
+"Nystrom, Joel",CAR,RD,Right,23,0,8,8,0.24,0,"$925,000","$925,000",2 yrs,ELC
+"Doan, Josh",BUF,RW,Right,23,14,16,30,0.68,0,"$925,000","$925,000",3 yrs,ELC
+"Kirsanov, Kirill",LAK,LD,Left,23,0,0,0,0,0,"$925,000","$925,000",2 yrs,ELC
+"Khusnutdinov, Marat",BOS,"C, LW, RW",Left,23,9,11,20,0.49,0,"$925,000","$900,000",2 yrs,Std (Ext)
+"Rizzo, Massimo",PHI,C,Left,24,0,0,0,0,0,"$925,000","$925,000",2 yrs,ELC
+"Aspinall, Nathan",NYR,LW,Left,19,0,0,0,0,0,"$925,000","$860,000",3 yrs,ELC
+"Kapanen, Oliver",MTL,"C, RW, LW",Right,22,16,11,27,0.59,0,"$925,000","$925,000",3 yrs,ELC
+"Ufko, Ryan",NSH,RD,Right,22,0,0,0,0,0,"$925,000","$925,000",3 yrs,ELC
+"Buium, Shai",DET,LD,Left,22,0,0,0,0,0,"$925,000","$925,000",3 yrs,ELC
+"Lachance, Shane",NJD,LW,Left,22,0,0,0,0,0,"$925,000","$925,000",2 yrs,ELC
+"Makar, Taylor",COL,LW,Left,24,0,0,0,0,0,"$925,000","$925,000",1 yrs,ELC
+"Broz, Tristan",PIT,C,Left,23,0,0,0,0,0,"$925,000","$925,000",3 yrs,ELC
+"Tucker, Tyler",STL,"LD, RD",Left,25,2,6,8,0.2,0,"$925,000","$900,000",2 yrs,Std (Ext)
+"Wallinder, William",DET,LD,Left,23,0,0,0,0,0,"$925,000","$925,000",3 yrs,ELC
+"Williams, Jack",CBJ,"C, RW",Right,23,0,0,0,0,0,"$923,750","$872,500",2 yrs,ELC
+"Medvedev, Alexei",VAN,G,Left,18,0,0,0,0,0,"$923,333","$872,500",3 yrs,ELC
+"Suniev, Aydar",CGY,LW,Left,21,0,0,0,0,0,"$923,333","$950,000",3 yrs,ELC
+"Fowler, Jacob",MTL,G,Left,21,0,0,0,0,0.908,"$923,333","$870,000",3 yrs,ELC
+"Kiiskinen, Jesse",DET,RW,Right,20,0,0,0,0,0,"$923,333","$870,000",3 yrs,ELC
+"Lombardi, Jimmy",LAK,C,Left,18,0,0,0,0,0,"$923,333","$860,000",3 yrs,ELC
+"Lutz, Julian",UTA,LW,Left,21,0,0,0,0,0,"$923,333","$950,000",3 yrs,ELC
+"Patterson, Riley",VAN,C,Right,19,0,0,0,0,0,"$923,333","$860,000",3 yrs,ELC
+"Chesley, Ryan",WSH,RD,Right,21,0,0,0,0,0,"$923,333","$870,000",3 yrs,ELC
+"MacDonald, Caleb",CBJ,LD,Left,23,0,0,0,0,0,"$922,500","$897,500",2 yrs,ELC
+"Kaplan, Devin",PHI,"LW, RW",Right,22,0,0,0,0,0,"$921,667","$895,000",3 yrs,ELC
+"Sandin-Pellikka , Axel",DET,RD,Right,20,5,12,17,0.36,0,"$918,333","$950,000",3 yrs,ELC
+"Yager, Brayden",WPG,C,Right,21,0,0,0,0,0,"$918,333","$950,000",3 yrs,ELC
+"Ritchie, Calum",NYI,"RW, LW, C",Right,20,7,4,11,0.32,0,"$918,333","$950,000",3 yrs,ELC
+"Jiricek, David",MIN,RD,Right,22,0,0,0,0,0,"$918,333","$855,000",3 yrs,ELC
+"Bystedt, Filip",SJS,C,Left,21,0,0,0,0,0,"$918,333","$950,000",3 yrs,ELC
+"Ryabkin, Ivan",CAR,C,Left,18,0,0,0,0,0,"$918,333","$850,000",3 yrs,ELC
+"Lekkerimaki, Jonathan",VAN,RW,Right,21,1,1,2,0.25,0,"$918,333","$950,000",3 yrs,ELC
+"Korchinski, Kevin",CHI,LD,Left,21,0,1,1,0.5,0,"$918,333","$855,000",3 yrs,ELC
+"Bichsel, Lian",DAL,"LD, RD",Left,21,1,2,3,0.12,0,"$918,333","$950,000",3 yrs,ELC
+"Holinka, Miroslav",TOR,C,Right,20,0,0,0,0,0,"$918,333","$850,000",3 yrs,ELC
+"Stenberg, Otto",STL,C,Left,20,1,5,6,0.5,0,"$918,333","$950,000",3 yrs,ELC
+"Mintyukov, Pavel",ANA,"LD, RD",Left,22,5,6,11,0.28,0,"$918,333","$855,000",3 yrs,ELC
+"Heidt, Riley",MIN,C,Left,20,0,0,0,0,0,"$918,333","$950,000",3 yrs,ELC
+"Nemec, Simon",NJD,"RD, LD",Right,21,7,11,18,0.55,0,"$918,333","$855,000",3 yrs,ELC
+"Lindstein, Theo",STL,LD,Left,21,0,0,0,0,0,"$918,333","$950,000",3 yrs,ELC
+"Chiarot, Gabe",VAN,RW,Right,19,0,0,0,0,0,"$916,667","$850,000",3 yrs,ELC
+"Fuder, Jaxon",DAL,C,Left,19,0,0,0,0,0,"$916,667","$850,000",3 yrs,ELC
+"Morrow, Scott",NYR,RD,Right,23,0,3,3,0.16,0,"$916,667","$925,000",3 yrs,ELC
+"Legault, Charles-Alexis",CAR,RD,Right,22,1,1,2,0.25,0,"$915,833","$927,500",3 yrs,ELC
+"Prokhorov, Daniil",NYI,RW,Left,18,0,0,0,0,0,"$915,000","$872,500",3 yrs,ELC
+"Tuch, Luke",MTL,LW,Left,23,0,0,0,0,0,"$912,500","$925,000",2 yrs,ELC
+"Gagne, Alex",COL,LD,Left,23,0,0,0,0,0,"$910,000","$872,500",2 yrs,ELC
+"James, Dominic",TBL,C,Left,23,3,5,8,0.28,0,"$910,000","$872,500",2 yrs,ELC
+"Muggli, Leon",WSH,LD,Left,19,0,0,0,0,0,"$908,333","$872,500",3 yrs,ELC
+"Mahura, Josh",SEA,"RD, LD",Left,27,1,2,3,0.15,0,"$907,500","$900,000",2 yrs,Std (Ext)
+"Spellacy, Anthony (AJ)",CHI,RW,Right,19,0,0,0,0,0,"$906,667","$872,500",3 yrs,ELC
+"Elick, Charlie",CBJ,RD,Right,19,0,0,0,0,0,"$906,667","$872,500",3 yrs,ELC
+"Freij, Alfons",WPG,LD,Left,19,0,0,0,0,0,"$905,833","$872,500",3 yrs,ELC
+"Mazur, Carter",DET,LW,Right,23,0,0,0,0,0,"$905,833","$925,000",3 yrs,ELC
+"Blake, Jackson",CAR,"RW, LW",Right,22,14,12,26,0.57,0,"$905,833","$925,000",3 yrs,ELC
+"Behrens, Sean",COL,LD,Left,22,0,0,0,0,0,"$905,833","$925,000",3 yrs,ELC
+"Havelid, Mattias",SJS,RD,Right,22,0,0,0,0,0,"$905,000","$870,000",3 yrs,ELC
+"Funk, Zac",WSH,RW,Left,22,0,0,0,0,0,"$905,000","$895,000",3 yrs,ELC
+"Andrae, Emil",PHI,"RD, LD",Left,23,1,9,10,0.3,0,"$903,333","$925,000",3 yrs,ELC
+"Stromgren, William",CGY,LW,Left,22,0,0,0,0,0,"$900,833","$917,500",3 yrs,ELC
+"Jones, Caleb",PIT,"LD, RD",Left,28,0,1,1,0.14,0,"$900,000","$800,000",2 yrs,Std
+"Bryson, Jacob",BUF,"LD, RD",Left,28,2,3,5,0.18,0,"$900,000","$900,000",1 yrs,Std (Ext)
+"Veleno, Joe",MTL,"C, RW, LW",Left,26,2,2,4,0.1,0,"$900,000","$900,000",1 yrs,Std
+"Beecher, John",CGY,"C, RW",Left,24,1,0,1,0.17,0,"$900,000","$900,000",1 yrs,Std (Ext)
+"Kirkland, Justin",CGY,"RW, C",Left,29,0,1,1,0.08,0,"$900,000","$900,000",1 yrs,Std (Ext)
+"Slaggert, Landon",CHI,"LW, RW",Left,23,2,2,4,0.2,0,"$900,000","$900,000",2 yrs,Std (Ext)
+"Crevier, Louis",CHI,"RD, LD",Right,24,4,10,14,0.33,0,"$900,000","$850,000",2 yrs,Std (2-way)
+"Gatcomb, Marc",NYI,"RW, LW, C",Right,26,1,1,2,0.11,0,"$900,000","$900,000",1 yrs,Std (Ext)
+"McCarron, Michael",NSH,"C, RW",Right,30,1,7,8,0.18,0,"$900,000","$900,000",2 yrs,Std (Ext)
+"Juulsen, Noah",PHI,RD,Right,28,1,5,6,0.19,0,"$900,000","$900,000",1 yrs,Std
+"Ludwinski, Paul",CHI,C,Left,21,0,0,0,0,0,"$900,000","$950,000",3 yrs,ELC
+"Shea, Ryan",PIT,LD,Left,28,2,14,16,0.36,0,"$900,000","$900,000",1 yrs,Std (Ext)
+"Jones, Zac",BUF,LD,Left,25,0,0,0,0,0,"$900,000","$900,000",1 yrs,Std (2-way)
+"Engstrom, Adam",MTL,"LD, RD",Left,22,0,0,0,0,0,"$896,667","$870,000",3 yrs,ELC
+"Myatovic, Nico",ANA,LW,Left,21,0,0,0,0,0,"$896,667","$870,000",3 yrs,ELC
+"McAllister, Ryan",FLA,C,Left,24,0,0,0,0,0,"$896,667","$950,000",3 yrs,ELC
+"Mercuri, Lucas",TBL,C,Right,23,0,0,0,0,0,"$896,250","$867,500",2 yrs,ELC
+"Thompson, Aidan",CHI,C,Left,23,0,0,0,0,0,"$895,000","$870,000",2 yrs,ELC
+"Julien, Jacob",WPG,C,Left,21,0,0,0,0,0,"$895,000","$870,000",3 yrs,ELC
+"Cagnoni, Luca",SJS,"LD, RD",Left,21,0,0,0,0,0,"$895,000","$895,000",3 yrs,ELC
+"Rolston, Ryder",NSH,RW,Right,24,0,0,0,0,0,"$895,000","$925,000",3 yrs,ELC
+"Rosen, Isak",BUF,RW,Left,22,3,4,7,0.54,0,"$894,167","$832,500",3 yrs,ELC
+"Edvinsson, Simon",DET,LD,Left,22,5,11,16,0.36,0,"$894,167","$832,500",3 yrs,ELC
+"Rehkopf, Carson",SEA,LW,Left,21,0,0,0,0,0,"$891,667","$870,000",3 yrs,ELC
+"Goyette, David",SEA,C,Left,21,0,0,0,0,0,"$891,667","$950,000",3 yrs,ELC
+"Firkus, Jagger",SEA,RW,Right,21,0,0,0,0,0,"$891,667","$950,000",3 yrs,ELC
+"Nyman, Jani",SEA,"LW, RW",Left,21,4,2,6,0.25,0,"$891,667","$950,000",3 yrs,ELC
+"Dragicevic, Lukas",SEA,RD,Right,20,0,0,0,0,0,"$891,667","$870,000",3 yrs,ELC
+"Kokko, Niklas",SEA,G,Left,21,0,0,0,0,0,"$891,667","$950,000",3 yrs,ELC
+"Molgaard, Oscar Fisker",SEA,C,Left,20,0,1,1,0.5,0,"$891,667","$870,000",3 yrs,ELC
+"Fleury, Cale",SEA,RD,Right,27,1,1,2,0.14,0,"$890,000","$925,000",2 yrs,Std (Ext)
+"Gill, Spencer",PHI,RD,Right,19,0,0,0,0,0,"$890,000","$872,500",3 yrs,ELC
+"Lambert, Brad",WPG,"RW, C",Right,22,1,0,1,0.25,0,"$886,667","$855,000",3 yrs,ELC
+"Nadeau, Bradly",CAR,LW,Right,20,2,0,2,0.25,0,"$886,667","$950,000",3 yrs,ELC
+"Terrance, Carey",NYR,C,Left,20,0,0,0,0,0,"$886,667","$870,000",3 yrs,ELC
+"Barlow, Colby",WPG,LW,Left,20,0,0,0,0,0,"$886,667","$950,000",3 yrs,ELC
+"Geekie, Conor",TBL,"RW, C, LW",Left,21,0,1,1,0.17,0,"$886,667","$855,000",3 yrs,ELC
+"Dvorsky, Dalibor",STL,RW,Left,20,6,3,9,0.25,0,"$886,667","$950,000",3 yrs,ELC
+"Edstrom, David",NSH,C,Left,20,0,0,0,0,0,"$886,667","$950,000",3 yrs,ELC
+"Reinbacher, David",MTL,RD,Right,21,0,0,0,0,0,"$886,667","$950,000",3 yrs,ELC
+"Mateychuk, Denton",CBJ,"RD, LD",Left,21,8,13,21,0.48,0,"$886,667","$855,000",3 yrs,ELC
+"Sale, Eduard",SEA,LW,Left,20,0,0,0,0,0,"$886,667","$950,000",3 yrs,ELC
+"Mesar, Filip",MTL,RW,Right,22,0,0,0,0,0,"$886,667","$855,000",3 yrs,ELC
+"Kulich, Jiri",BUF,C,Left,21,3,2,5,0.42,0,"$886,667","$855,000",3 yrs,ELC
+"Kemell, Joakim",NSH,RW,Right,21,0,0,0,0,0,"$886,667","$855,000",3 yrs,ELC
+"Blomqvist, Joel",PIT,G,Left,24,0,0,0,0,0,"$886,667","$925,000",3 yrs,ELC
+"Ohgren, Liam",VAN,LW,Left,21,0,0,0,0,0,"$886,667","$855,000",3 yrs,ELC
+"Kasper, Marco",DET,C,Left,21,3,3,6,0.13,0,"$886,667","$855,000",3 yrs,ELC
+"Savoie, Matthew",EDM,"LW, C",Right,22,7,7,14,0.3,0,"$886,667","$855,000",3 yrs,ELC
+"Lamoureux, Maveric",UTA,RD,Right,22,0,1,1,0.2,0,"$886,667","$855,000",3 yrs,ELC
+"Danielson, Nate",DET,C,Right,21,2,5,7,0.25,0,"$886,667","$950,000",3 yrs,ELC
+"Gaucher, Nathan",ANA,C,Right,22,0,0,0,0,0,"$886,667","$855,000",3 yrs,ELC
+"Ostlund, Noah",BUF,"C, LW",Left,21,7,5,12,0.38,0,"$886,667","$855,000",3 yrs,ELC
+"Bonk, Oliver",PHI,RD,Right,21,0,0,0,0,0,"$886,667","$950,000",3 yrs,ELC
+"Pickering, Owen",PIT,"LD, RD",Left,21,0,0,0,0,0,"$886,667","$855,000",3 yrs,ELC
+"Musty, Quentin",SJS,LW,Left,20,0,0,0,0,0,"$886,667","$950,000",3 yrs,ELC
+"Schaefer, Reid",NSH,LW,Left,22,4,2,6,0.27,0,"$886,667","$855,000",3 yrs,ELC
+"Honzek, Samuel",CGY,LW,Left,21,2,2,4,0.22,0,"$886,667","$950,000",3 yrs,ELC
+"Wright, Shane",SEA,"C, RW, LW",Right,22,7,9,16,0.36,0,"$886,667","$855,000",3 yrs,ELC
+"Molendyk, Tanner",NSH,LD,Left,20,0,0,0,0,0,"$886,667","$950,000",3 yrs,ELC
+"Leinonen, Topias",BUF,G,Left,21,0,0,0,0,0,"$886,667","$870,000",3 yrs,ELC
+"Veremyev, Gleb",NYI,C,Left,22,0,0,0,0,0,"$885,000","$872,500",2 yrs,ELC
+"Barkey, Denver",PHI,C,Left,20,1,2,3,0.27,0,"$881,667","$870,000",3 yrs,ELC
+"Pulkkinen, Jesse",NYI,LD,Left,21,0,0,0,0,0,"$880,833","$872,500",3 yrs,ELC
+"Harding, Taige",CHI,LD,Left,24,0,0,0,0,0,"$880,000","$867,500",2 yrs,ELC
+"Kyrou, Christian",PHI,RD,Right,22,0,0,0,0,0,"$878,333","$895,000",3 yrs,ELC
+"Misiak, Martin",CHI,RW,Left,21,0,0,0,0,0,"$878,333","$870,000",3 yrs,ELC
+"Thomas, Patrick",WSH,C,Left,21,0,0,0,0,0,"$878,333","$870,000",3 yrs,ELC
+"Halttunen, Kasper",SJS,RW,Right,20,0,0,0,0,0,"$876,667","$920,000",3 yrs,ELC
+"Chibrikov, Nikita",WPG,RW,Left,22,0,0,0,0,0,"$875,833","$892,500",3 yrs,ELC
+"Schmid, Akira",VGK,G,Left,25,0,0,0,0,0.895,"$875,000","$875,000",2 yrs,Std
+"Smith, Blake",TOR,D,Left,21,0,0,0,0,0,"$875,000","$875,000",3 yrs,ELC
+"Whitehead, Cameron",VGK,G,Left,22,0,0,0,0,0,"$875,000","$875,000",2 yrs,ELC
+"Gilbert, Dennis",OTT,"LD, RD",Left,29,0,0,0,0,0,"$875,000","$875,000",1 yrs,Std
+"Belliveau, Isaac",BUF,LD,Left,23,0,0,0,0,0,"$875,000","$875,000",3 yrs,ELC
+"Bernard-Docker, Jacob",DET,RD,Right,25,0,3,3,0.1,0,"$875,000","$875,000",1 yrs,Std
+"Quillan, Jacob",TOR,C,Left,23,0,0,0,0,0,"$875,000","$875,000",2 yrs,ELC
+"Woolley, Jared",LAK,LD,Left,19,0,0,0,0,0,"$875,000","$862,500",3 yrs,ELC
+"Prokop, John",TOR,D,Left,24,0,0,0,0,0,"$875,000","$875,000",1 yrs,ELC
+"Gerasimyuk, Kirill",FLA,G,Left,22,0,0,0,0,0,"$875,000","$862,500",2 yrs,ELC
+"Mailloux, Logan",STL,RD,Right,22,1,1,2,0.06,0,"$875,000","$832,500",3 yrs,ELC
+Lucas Ellinas,OTT,LW,Left,19,0,0,0,0,0,"$875,000","$875,000",3 yrs,ELC
+"Haymes, Luke",TOR,C,Left,22,0,0,0,0,0,"$875,000","$875,000",2 yrs,ELC
+"Blumel, Matej",BOS,RW,Left,25,0,0,0,0,0,"$875,000","$875,000",1 yrs,Std
+"Grebenkin, Nikita",PHI,RW,Left,22,3,7,10,0.31,0,"$875,000","$875,000",3 yrs,ELC
+"Matinpalo, Nikolas",OTT,RD,Right,27,0,4,4,0.14,0,"$875,000","$825,000",2 yrs,Std (Ext)
+"Salin, Otto",LAK,RD,Right,21,0,0,0,0,0,"$875,000","$862,500",3 yrs,ELC
+"Kettles, Peyton",PIT,RD,Right,18,0,0,0,0,0,"$875,000","$875,000",3 yrs,ELC
+"Hutson, Quinn",EDM,RW,Right,24,1,0,1,0.25,0,"$875,000","$875,000",2 yrs,ELC
+"Hlavaj, Samuel",MIN,G,Left,24,0,0,0,0,0,"$875,000","$880,000",2 yrs,ELC
+"Cowan, Easton",TOR,RW,Left,20,7,7,14,0.41,0,"$873,500","$923,500",3 yrs,ELC
+"Jecho, Adam",STL,C,Right,19,0,0,0,0,0,"$872,500","$872,500",3 yrs,ELC
+"Ravinskis, Anri",VAN,RW,Left,23,0,0,0,0,0,"$872,500","$872,500",2 yrs,ELC
+"Valis, Borya",TOR,RW,Right,21,0,0,0,0,0,"$872,500","$872,500",3 yrs,ELC
+"Tung, Callum",NYR,G,Left,22,0,0,0,0,0,"$872,500","$872,500",3 yrs,ELC
+Carter King,CGY,C,Left,24,0,0,0,0,0,"$872,500","$872,500",1 yrs,ELC
+"Bradley, Chase",COL,LW,Left,24,0,0,0,0,0,"$872,500","$872,500",2 yrs,ELC
+"Gay, Cooper",COL,RW,Left,23,0,0,0,0,0,"$872,500","$872,500",2 yrs,ELC
+"Meneghin, Harrison",TBL,G,Left,21,0,0,0,0,0,"$872,500","$872,500",3 yrs,ELC
+"Posch, Isak",COL,G,Left,23,0,0,0,0,0,"$872,500","$872,500",2 yrs,ELC
+"Gaucher, Jacob",PHI,C,Right,24,0,0,0,0,0,"$872,500","$890,000",2 yrs,ELC
+"Fernstrom, Melvin",PIT,RW,Right,19,0,0,0,0,0,"$872,500","$872,500",3 yrs,ELC
+"Say, Owen",CGY,G,Left,24,0,0,0,0,0,"$872,500","$872,500",1 yrs,ELC
+Simon Zajicek,BOS,G,Left,24,0,0,0,0,0,"$872,500","$872,500",1 yrs,ELC
+"Lavoie, Tomas",UTA,RD,Right,19,0,0,0,0,0,"$872,500","$872,500",3 yrs,ELC
+"Marjala, Viljami",EDM,LW,Left,22,0,0,0,0,0,"$872,500","$872,500",2 yrs,ELC
+"Morin, Etienne",CGY,LD,Left,20,0,0,0,0,0,"$871,667","$895,000",3 yrs,ELC
+"Gardner, Evan",CBJ,G,Left,19,0,0,0,0,0,"$870,833","$872,500",3 yrs,ELC
+"Kaskimaki, Aleksanteri",STL,C,Left,21,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Doucet, Alexandre",DET,LW,Left,24,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Loshko, Andrei",SEA,C,Left,21,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Johansson, Anton",DET,RD,Right,21,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Hyry, Arttu",DAL,RW,Right,24,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Thiesing, Camden",NYI,C,Right,24,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Sedoff, Christoffer",VGK,LD,Left,23,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Kurth, Connor",TBL,RW,Right,22,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Punnett, Connor",DAL,LD,Left,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Wendt, Dylan",NJD,RW,Right,25,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Gill, Dyllan",TBL,RD,Right,21,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Szturc, Gabriel",TBL,C,Left,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Rychlovsky, Jakub",DET,LW,Left,24,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Stefan, James",EDM,RW,Right,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Hryckowian, Justin",DAL,"LW, C",Left,24,7,7,14,0.31,0,"$870,000","$870,000",2 yrs,ELC
+"McDonald, Kyle",DAL,RW,Right,23,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Roed, Lleyton",SEA,LW,Left,23,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Morrison, Logan",SEA,C,Right,23,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Krys, Luke",DAL,RD,Right,25,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Maggio, Matthew",NYI,RW,Right,23,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Poitras, Matthew",BOS,"C, LW",Right,21,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Matikka, Miko",UTA,RW,Right,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Roelens, Milo",TBL,C,Left,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Laba, Noah",NYR,C,Right,22,5,7,12,0.27,0,"$870,000","$870,000",2 yrs,ELC
+"Johannesson, Samuel",STL,RD,Right,25,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Suchanek, Tomas",ANA,G,Left,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Robertson, Tucker",PHI,C,Right,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Mueller, Ty",VAN,C,Left,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Brennan, Tyler",NJD,G,Left,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Mancini, Victor",VAN,RD,Right,23,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Ostman, Victor",SEA,G,Left,25,0,0,0,0,0,"$870,000","$870,000",2 yrs,ELC
+"Neuchev, Viktor",BUF,LW,Left,22,0,0,0,0,0,"$870,000","$870,000",3 yrs,ELC
+"Smith, Gabe",UTA,C,Left,19,0,0,0,0,0,"$869,167","$872,500",3 yrs,ELC
+"Allard, Owen",UTA,C,Left,22,0,0,0,0,0,"$869,167","$872,500",3 yrs,ELC
+"Pettersson, Lucas",ANA,C,Left,19,0,0,0,0,0,"$869,050","$872,500",3 yrs,ELC
+"Thorpe, Tyler",MTL,RW,Right,20,0,0,0,0,0,"$868,333","$872,500",3 yrs,ELC
+"Jefferies, Alex",NYI,LW,Right,24,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Martino, Ayrton",DAL,LW,Left,23,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Berard, Brett",NYR,"LW, RW",Left,23,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Bankier, Caedan",MIN,C,Left,22,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Flinton, Cooper",TBL,LW,Left,22,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Duke, Dylan",TBL,LW,Left,22,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Peterson, Dylan",STL,C,Right,24,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Liukas, Eetu",NYI,LW,Left,23,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Cardwell, Ethan",SJS,"RW, LW",Right,23,1,0,1,0.14,0,"$867,500","$867,500",3 yrs,ELC
+"Richard, Guillaume",CBJ,LD,Left,22,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Malek, Jakub",NJD,G,Left,23,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Wright, Jared",LAK,RW,Right,23,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Chmelar, Jaroslav",NYR,RW,Right,22,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Grubbe, Jayden",EDM,C,Right,23,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Ertel, Justin",DAL,LW,Left,22,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Connors, Kenny",LAK,C,Left,22,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Loof, Leo",STL,LD,Left,23,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Groshev, Maxim",TBL,RW,Left,24,0,1,1,1,0,"$867,500","$867,500",3 yrs,ELC
+"Novikov, Nikita",BUF,LD,Left,22,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Huuhtanen, Niko",TBL,RW,Right,22,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Duran, Riley",BOS,"RW, C",Right,23,0,0,0,0,0,"$867,500","$867,500",2 yrs,ELC
+"Robertsson, Simon",STL,RW,Left,22,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Lennox, Tristan",NYI,G,Left,23,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Ottavainen, Ville",SEA,RD,Right,23,0,0,0,0,0,"$867,500","$867,500",3 yrs,ELC
+"Bardakov, Zakhar",COL,C,Left,24,1,7,8,0.25,0,"$867,500","$867,500",1 yrs,ELC
+"Xhekaj, Florian",MTL,LW,Left,21,0,1,1,0.2,0,"$866,667","$870,000",3 yrs,ELC
+"Sergeev, Arsenii",CGY,G,Left,23,0,0,0,0,0,"$866,250","$865,000",2 yrs,ELC
+"Haight, Hunter",MIN,C,Right,21,0,0,0,0,0,"$865,833","$895,000",3 yrs,ELC
+"Hammell, Kaden",SEA,RD,Right,20,0,0,0,0,0,"$865,833","$870,000",3 yrs,ELC
+"Kumpulainen, Rasmus",MIN,C,Left,20,0,0,0,0,0,"$865,833","$870,000",3 yrs,ELC
+"Basha, Andrew",CGY,LW,Left,20,0,0,0,0,0,"$865,000","$872,500",3 yrs,ELC
+"Gibson, Andrew",NSH,RD,Right,20,0,0,0,0,0,"$865,000","$870,000",3 yrs,ELC
+"Hayes, Gavin",CHI,LW,Right,21,0,0,0,0,0,"$865,000","$870,000",3 yrs,ELC
+"Masters, Kyle",SJS,RD,Right,22,0,0,0,0,0,"$865,000","$865,000",3 yrs,ELC
+"Alscher, Marek",FLA,LD,Left,21,0,0,0,0,0,"$865,000","$870,000",3 yrs,ELC
+"Lardis, Nick",CHI,LW,Left,20,4,1,5,0.33,0,"$865,000","$870,000",3 yrs,ELC
+"Warren, Noah",ANA,RD,Right,21,0,0,0,0,0,"$865,000","$870,000",3 yrs,ELC
+"Becher, Ondrej",DET,C,Left,21,0,0,0,0,0,"$865,000","$865,000",3 yrs,ELC
+Riley Fiddler-Schultz,BUF,C,Left,23,0,0,0,0,0,"$865,000","$865,000",2 yrs,ELC
+"Luneau, Tristan",ANA,RD,Right,22,0,0,0,0,0,"$865,000","$870,000",3 yrs,ELC
+"Sidorov, Yegor",ANA,RW,Left,21,0,0,0,0,0,"$865,000","$865,000",3 yrs,ELC
+"Nause, Evan",FLA,LD,Left,22,0,0,0,0,0,"$864,167","$832,500",3 yrs,ELC
+"Clarke, Brandt",LAK,RD,Right,22,5,17,22,0.49,0,"$863,333","$832,500",3 yrs,ELC
+"Othmann, Brennan",NYR,LW,Left,23,0,0,0,0,0,"$863,333","$832,500",3 yrs,ELC
+"Lambos, Carson",MIN,LD,Left,22,0,0,0,0,0,"$863,333","$832,500",3 yrs,ELC
+"Stillman, Chase",VAN,RW,Right,22,0,0,0,0,0,"$863,333","$832,500",3 yrs,ELC
+"Lysell, Fabian",BOS,RW,Right,22,0,0,0,0,0,"$863,333","$832,500",3 yrs,ELC
+"Vaisanen, Kalle",NYR,LW,Right,22,0,0,0,0,0,"$863,333","$865,000",3 yrs,ELC
+"Olausson, Oskar",MIN,RW,Left,23,0,0,0,0,0,"$863,333","$832,500",3 yrs,ELC
+"Cossa, Sebastian",DET,G,Left,23,0,0,0,0,0,"$863,333","$832,500",3 yrs,ELC
+"Boucher, Tyler",OTT,RW,Right,22,0,0,0,0,0,"$863,333","$832,500",3 yrs,ELC
+"Eklund, William",SJS,"LW, RW",Left,23,11,18,29,0.71,0,"$863,333","$832,500",3 yrs,ELC
+"L'Heureux, Zachary",NSH,LW,Left,22,0,0,0,0,0,"$863,333","$832,500",3 yrs,ELC
+"Bolduc, Zack",MTL,"RW, LW",Left,22,10,7,17,0.37,0,"$863,333","$832,500",3 yrs,ELC
+"Wheatcroft, Chase",DAL,C,Left,23,0,0,0,0,0,"$862,500","$847,500",3 yrs,ELC
+"Carfagna, Damien",EDM,D,Left,23,0,0,0,0,0,"$862,500","$862,500",2 yrs,ELC
+"Spacek, David",MIN,RD,Right,22,0,0,0,0,0,"$862,500","$862,500",3 yrs,ELC
+"Trikozov, Gleb",CAR,LW,Right,21,0,0,0,0,0,"$862,500","$862,500",3 yrs,ELC
+"Davidson, Jared",MTL,C,Left,23,0,1,1,0.1,0,"$862,500","$865,000",2 yrs,ELC
+"Murashov, Sergey",PIT,G,Right,21,0,0,0,0,0.897,"$861,110","$861,110",3 yrs,ELC
+"Kunc, Michal",UTA,LW,Left,25,0,0,0,0,0,"$861,000","$861,000",1 yrs,ELC
+"Gendron, Alexis",PHI,RW,Left,22,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"Guryev, Artem",PHI,LD,Left,22,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"Pietila, Chase",PIT,RD,Right,21,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"O'Hara, Cole",NSH,RW,Right,23,0,0,0,0,0,"$860,000","$860,000",2 yrs,ELC
+"Ungar, Connor",EDM,G,Left,24,0,0,0,0,0,"$860,000","$860,000",2 yrs,ELC
+"Pitre, Coulson",ANA,RW,Right,21,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"Laatsch, Daniel",PIT,LD,Left,23,0,0,0,0,0,"$860,000","$860,000",2 yrs,ELC
+"Locmelis, Dans",BOS,C,Left,21,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"Brunet, Frederic",BOS,"RD, LD",Left,22,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"Willis, Joey",NSH,C,Left,20,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"Dumais, Jordan",CBJ,RW,Right,21,0,0,0,0,0,"$860,000","$855,000",3 yrs,ELC
+"Del Bel Belluz, Luca",CBJ,C,Left,22,0,1,1,0.08,0,"$860,000","$855,000",3 yrs,ELC
+"Keskinen, Oiva",CBJ,C,Left,21,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"Leskovar, Stevie",MIN,LD,Left,21,0,0,0,0,0,"$860,000","$860,000",3 yrs,ELC
+"Allard, Tristan",TBL,LW,Left,23,0,0,0,0,0,"$860,000","$860,000",2 yrs,ELC
+"Murchison, Ty",PHI,LD,Left,22,0,0,0,0,0,"$860,000","$860,000",2 yrs,ELC
+"Szuber, Maksymilian",UTA,"RD, LD",Left,23,0,0,0,0,0,"$859,167","$860,000",3 yrs,ELC
+"Butler, Cameron",MIN,RW,Right,23,0,0,0,0,0,"$858,333","$860,000",3 yrs,ELC
+"Walton, Kieron",WPG,C,Left,19,0,0,0,0,0,"$858,333","$855,000",3 yrs,ELC
+"McCue, Max",CBJ,C,Left,22,0,0,0,0,0,"$858,333","$857,500",3 yrs,ELC
+"Vikman, Jesper",VGK,G,Left,23,0,0,0,0,0,"$858,000","$858,000",3 yrs,ELC
+"White, Gavin",DAL,RD,Right,23,0,0,0,0,0,"$857,500","$832,500",3 yrs,ELC
+"Bell, Parker",CGY,LW,Left,22,0,0,0,0,0,"$857,500","$857,500",3 yrs,ELC
+"Mateiko, Eriks",WSH,LW,Left,20,0,0,0,0,0,"$856,667","$872,500",3 yrs,ELC
+"Protas, Ilya",WSH,LW,Left,19,0,0,0,0,0,"$856,667","$872,500",3 yrs,ELC
+"Day, Nathaniel",EDM,G,Left,20,0,0,0,0,0,"$856,667","$860,000",3 yrs,ELC
+"Del Mastro, Ethan",CHI,LD,Left,22,0,0,0,0,0,"$855,833","$832,500",3 yrs,ELC
+"Allen, Cam",WSH,RD,Right,21,0,0,0,0,0,"$855,000","$870,000",3 yrs,ELC
+"Gylander, Carter",DET,G,Left,24,0,0,0,0,0,"$855,000","$855,000",2 yrs,ELC
+"Gucciardi, David",WSH,LD,Left,23,0,0,0,0,0,"$855,000","$855,000",2 yrs,ELC
+"Harding, Finn",PIT,RD,Right,20,0,0,0,0,0,"$855,000","$855,000",3 yrs,ELC
+"Ollas, Hugo",NYR,G,Left,23,0,0,0,0,0,"$855,000","$855,000",2 yrs,ELC
+"Smith, Konnor",ANA,LD,Left,21,0,0,0,0,0,"$855,000","$855,000",3 yrs,ELC
+"Jansson, Ludvig",FLA,RD,Right,22,0,0,0,0,0,"$855,000","$855,000",3 yrs,ELC
+"Chrona, Magnus",NSH,G,Left,25,0,0,0,0,0,"$855,000","$775,000",1 yrs,Std (2-way)
+"Susuyev, Nikita",STL,RW,Left,20,0,0,0,0,0,"$855,000","$855,000",3 yrs,ELC
+"Jonsson, Samuel",EDM,G,Left,22,0,0,0,0,0,"$855,000","$855,000",3 yrs,ELC
+"Vilmanis, Sandis",FLA,LW,Left,21,0,0,0,0,0,"$855,000","$855,000",3 yrs,ELC
+"Montgomery, Bryce",CAR,RD,Right,23,0,0,0,0,0,"$854,910","$854,910",3 yrs,ELC
+"Beck, Owen",MTL,"LW, C",Right,21,1,0,1,0.07,0,"$853,333","$835,000",3 yrs,ELC
+"Jamsen, Aatu",LAK,RW,Left,23,0,0,0,0,0,"$852,500","$852,500",2 yrs,ELC
+"Wiebe, Jaxsen",ANA,RW,Right,23,0,0,0,0,0,"$852,500","$850,000",3 yrs,ELC
+"Lawrence, Kaleb",LAK,C,Left,23,0,0,0,0,0,"$852,500","$852,500",3 yrs,ELC
+"Uronen, Tuomas",VGK,RW,Right,20,0,0,0,0,0,"$852,500","$852,500",3 yrs,ELC
+"Buteyets, Vyacheslav",ANA,G,Left,23,0,0,0,0,0.769,"$852,500","$852,500",2 yrs,ELC
+"Dean, Zach",STL,C,Left,23,0,0,0,0,0,"$852,500","$832,500",3 yrs,ELC
+"Demek, Jakub",VGK,C,Left,22,0,0,0,0,0,"$851,683","$851,049",3 yrs,ELC
+"Akhtyamov, Artur",TOR,G,Left,24,0,0,0,0,1,"$851,667","$855,000",3 yrs,ELC
+"Dorrington, Jackson",NYR,LD,Left,21,0,0,0,0,0,"$851,667","$855,000",3 yrs,ELC
+"Hanzel, Jeremy",NJD,LD,Left,22,0,0,0,0,0,"$851,667","$850,000",3 yrs,ELC
+"Ilyin, Mikhail",PIT,RW,Left,20,0,0,0,0,0,"$851,667","$850,000",3 yrs,ELC
+"Hofer, Ryan",WSH,C,Left,23,0,0,0,0,0,"$851,667","$845,000",3 yrs,ELC
+"Tverberg, Ryan",TOR,C,Right,23,0,0,0,0,0,"$851,667","$855,000",3 yrs,ELC
+"Lipkin, Sam",UTA,LW,Left,23,0,0,0,0,0,"$851,667","$850,000",3 yrs,ELC
+"Peksa, Vyacheslav",TOR,G,Left,23,0,0,0,0,0,"$851,667","$855,000",3 yrs,ELC
+"Greer, A.J.",FLA,"RW, LW, C",Left,29,9,8,17,0.38,0,"$850,000","$775,000",2 yrs,Std
+"Boqvist, Adam",NYI,"RD, LD",Right,25,0,1,1,0.08,0,"$850,000","$850,000",1 yrs,Std (Ext)
+"Koskenvuo, Aku",VAN,G,Left,22,0,0,0,0,0,"$850,000","$850,000",2 yrs,ELC
+"Steeves, Alex",BOS,"LW, RW, C",Left,26,8,6,14,0.48,0,"$850,000","$850,000",1 yrs,Std
+"MacDonell, Angus",DAL,C,Left,20,0,0,0,0,0,"$850,000","$860,000",3 yrs,ELC
+"Tiefensee, Arno",DAL,G,Left,23,0,0,0,0,0,"$850,000","$850,000",2 yrs,ELC
+"Silovs, Arturs",PIT,G,Left,24,0,2,0,0,0.888,"$850,000","$800,000",2 yrs,Std
+"Bjarnason, Carson",PHI,G,Left,20,0,0,0,0,0,"$850,000","$870,000",3 yrs,ELC
+"Toninato, Dominic",CHI,"RW, C",Left,31,0,1,1,0.2,0,"$850,000","$850,000",2 yrs,Std (2-way)
+"Wolf, Dustin",CGY,G,Left,24,0,0,0,0,0.898,"$850,000","$850,000",2 yrs,Std (2-way)
+"Roobroeck, Dylan",NYR,C,Left,21,0,0,0,0,0,"$850,000","$850,000",3 yrs,ELC
+"Lapierre, Hendrix",WSH,"C, RW",Left,23,0,6,6,0.14,0,"$850,000","$850,000",1 yrs,Std (Ext)
+"Reimer, James",OTT,G,Left,37,0,0,0,0,0,"$850,000","$850,000",1 yrs,Std
+"Seminoff, Matthew",DAL,RW,Right,22,0,0,0,0,0,"$850,000","$850,000",3 yrs,ELC
+"Muhonen, Niilopekka",DAL,LD,Left,19,0,0,0,0,0,"$850,000","$830,000",3 yrs,ELC
+"Myers, Philippe",TOR,RD,Right,28,0,2,2,0.09,0,"$850,000","$850,000",2 yrs,Std (Ext)
+"Colangelo, Sam",ANA,RW,Right,24,1,0,1,0.14,0,"$850,000","$850,000",2 yrs,Std (2-way)
+"Swick, Trent",VGK,LW,Left,21,0,0,0,0,0,"$850,000","$850,000",3 yrs,ELC
+"Balinskis, Uvis",FLA,LD,Left,29,1,7,8,0.22,0,"$850,000","$850,000",2 yrs,Std (Ext)
+"Girgensons, Zemgus",TBL,"RW, LW, C",Left,32,6,4,10,0.27,0,"$850,000","$775,000",3 yrs,Std
+"Clara, Damian",ANA,G,Left,21,0,0,0,0,0,"$846,667","$870,000",3 yrs,ELC
+"Samson, Ethan",TBL,RD,Right,22,0,0,0,0,0,"$846,667","$810,000",3 yrs,ELC
+"Sawchyn, Gracyn",FLA,C,Right,20,0,0,0,0,0,"$846,667","$870,000",3 yrs,ELC
+"Pinelli, Luca",CBJ,C,Left,20,0,0,0,0,0,"$846,667","$870,000",3 yrs,ELC
+"Savoie, Samuel",CHI,LW,Left,21,0,0,0,0,0,"$846,667","$870,000",3 yrs,ELC
+"Bertucci, Tristan",DAL,LD,Left,20,0,0,0,0,0,"$846,667","$870,000",3 yrs,ELC
+"George, Carter",LAK,G,Left,19,0,0,0,0,0,"$845,833","$875,000",3 yrs,ELC
+"Brunicke, Harrison",PIT,RD,Right,19,1,0,1,0.11,0,"$845,833","$875,000",3 yrs,ELC
+"Howe, Tanner",PIT,LW,Left,20,0,0,0,0,0,"$845,833","$875,000",3 yrs,ELC
+"Roest, Austin",NSH,RW,Right,21,0,0,0,0,0,"$845,000","$845,000",3 yrs,ELC
+"Pinelli, Francesco",LAK,C,Left,22,0,0,0,0,0,"$845,000","$800,000",3 yrs,ELC
+"Ivan, Ivan",COL,"C, LW",Left,23,0,1,1,0.2,0,"$845,000","$845,000",2 yrs,ELC
+"Uchacz, Kai",VGK,C,Right,22,0,0,0,0,0,"$845,000","$845,000",2 yrs,ELC
+"Khazheev, Ruslan",CAR,G,Left,21,0,0,0,0,0,"$845,000","$845,000",3 yrs,ELC
+"Zellweger, Olen",ANA,"LD, RD",Left,22,6,11,17,0.39,0,"$844,167","$832,500",3 yrs,ELC
+"Chiasson, Jake",OTT,RW,Right,22,0,0,0,0,0,"$843,333","$845,000",3 yrs,ELC
+"Cristall, Andrew",WSH,LW,Left,20,0,0,0,0,0,"$841,667","$870,000",3 yrs,ELC
+"Hildeby, Dennis",TOR,G,Left,24,0,0,0,0,0.916,"$841,667","$775,000",3 yrs,Std (2-way)
+"Furlong, Jake",CHI,LD,Left,21,0,0,0,0,0,"$841,667","$862,500",3 yrs,ELC
+"Malatesta, James",CBJ,LW,Left,22,0,0,0,0,0,"$841,667","$800,000",3 yrs,ELC
+"Milic, Thomas",WPG,G,Left,22,0,0,0,0,0.871,"$841,667","$845,000",3 yrs,ELC
+"Lindbom, Carl",VGK,G,Left,22,0,0,0,0,0.873,"$840,000","$840,000",3 yrs,ELC
+"Kuefler, Daylan",NYI,LW,Left,23,0,0,0,0,0,"$840,000","$840,000",3 yrs,ELC
+"Dvorak, Jakub",LAK,LD,Left,20,0,0,0,0,0,"$840,000","$900,000",3 yrs,ELC
+"He, Kevin",WPG,LW,Left,19,0,0,0,0,0,"$840,000","$872,500",3 yrs,ELC
+"Saarinen, Kim",SEA,G,Left,19,0,0,0,0,0,"$840,000","$872,500",3 yrs,ELC
+"Marrelli, Luca",CBJ,RD,Right,20,0,0,0,0,0,"$839,167","$872,500",3 yrs,ELC
+"Lombardi, Amadeus",DET,C,Left,22,0,0,0,0,0,"$838,333","$775,000",3 yrs,ELC
+"McConnell-Barker, Bryce",NYR,C,Left,21,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Squires, Cam",NJD,RW,Right,20,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Pettersson, Elias",VAN,"LD, RD",Left,21,1,5,6,0.16,0,"$838,333","$870,000",3 yrs,ELC
+"George, Isaiah",NYI,LD,Left,21,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Nurmi, Jesse",NYI,LW,Left,20,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Filmon, Josh",NJD,LW,Left,21,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Pekarcik, Juraj",STL,LW,Left,20,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Buchinger, Michael",STL,LD,Left,21,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Burns, Quinton",STL,LD,Left,20,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Goldsmith, Terrell",UTA,LD,Left,20,0,0,0,0,0,"$838,333","$870,000",3 yrs,ELC
+"Badinka, Dominik",CAR,RD,Right,20,0,0,0,0,0,"$838,283","$872,500",3 yrs,ELC
+"Holtz, Alexander",VGK,RW,Right,23,1,2,3,0.21,0,"$837,500","$825,000",2 yrs,Std (Ext)
+"Bowman, Braeden",VGK,RW,Right,22,5,9,14,0.5,0,"$837,500","$837,500",2 yrs,ELC
+"Annunen, Justus",NSH,G,Left,25,0,0,0,0,0.885,"$837,500","$875,000",2 yrs,Std (2-way)
+"Harrison, Brett",BOS,C,Left,22,0,0,0,0,0,"$836,667","$775,000",3 yrs,ELC
+"Laroque, Gannon",MTL,RD,Right,22,0,0,0,0,0,"$836,667","$775,000",3 yrs,ELC
+"Fleming, Joe",VGK,RW,Right,22,0,0,0,0,0,"$836,667","$775,000",3 yrs,ELC
+"Bloom, Josh",VAN,LW,Left,22,0,0,0,0,0,"$836,667","$775,000",3 yrs,ELC
+"Andonovski, Matthew",OTT,LD,Left,20,0,0,0,0,0,"$836,667","$855,000",3 yrs,ELC
+"Nadeau, Olivier",BUF,RW,Right,22,0,0,0,0,0,"$836,667","$775,000",3 yrs,ELC
+"Kidney, Riley",MTL,C,Left,22,0,0,0,0,0,"$836,667","$775,000",3 yrs,ELC
+"Vilen, Topias",NJD,LD,Left,22,0,0,0,0,0,"$836,667","$775,000",3 yrs,ELC
+"Nelson, Ty",SEA,RD,Right,21,0,0,0,0,0,"$836,667","$867,500",3 yrs,ELC
+"Price, Caden",SEA,LD,Left,20,0,0,0,0,0,"$835,833","$867,500",3 yrs,ELC
+"Gustafsson, David",WPG,"RW, C",Left,25,0,0,0,0,0,"$835,000","$835,000",2 yrs,Std (2-way)
+"Gojsic, Hiroki",NSH,RW,Right,19,0,0,0,0,0,"$835,000","$865,000",3 yrs,ELC
+"Stancl, Jakub",STL,C,Left,20,0,0,0,0,0,"$835,000","$865,000",3 yrs,ELC
+"Roy, Joshua",MTL,"RW, LW",Left,22,0,0,0,0,0,"$835,000","$775,000",3 yrs,ELC
+"Nordh, Noel",UTA,LW,Left,20,0,0,0,0,0,"$835,000","$865,000",3 yrs,ELC
+"Pettersson, Oskar",OTT,RW,Right,21,0,0,0,0,0,"$835,000","$865,000",3 yrs,ELC
+"Ratzlaff, Scott",BUF,G,Left,20,0,0,0,0,0,"$835,000","$865,000",3 yrs,ELC
+"Komarov, Vsevolod",BUF,RD,Right,22,0,0,0,0,0,"$835,000","$865,000",3 yrs,ELC
+"Wahlberg, Anton",BUF,C,Left,20,0,0,0,0,0,"$833,333","$870,000",3 yrs,ELC
+"Klimovich, Danila",VAN,RW,Right,23,0,0,0,0,0,"$833,333","$832,500",3 yrs,ELC
+"Gauthier, Ethan",TBL,RW,Right,20,0,0,0,0,0,"$833,333","$870,000",3 yrs,ELC
+"Kmec, Viliam",VGK,RD,Right,22,0,0,0,0,0,"$833,333","$835,000",3 yrs,ELC
+"Akey, Beau",EDM,RD,Right,20,0,0,0,0,0,"$831,667","$870,000",3 yrs,ELC
+"Edward, Jackson",BOS,LD,Left,21,0,0,0,0,0,"$831,667","$860,000",3 yrs,ELC
+"Johansson, Loke",BOS,LD,Left,20,0,0,0,0,0,"$831,667","$860,000",3 yrs,ELC
+"Alriksson, Vilmer",VAN,LW,Left,20,0,0,0,0,0,"$831,667","$860,000",3 yrs,ELC
+"Tuomaala, Samu",DAL,RW,Right,23,0,0,0,0,0,"$830,833","$825,000",3 yrs,ELC
+"DiVincentiis, Domenic",WPG,G,Left,21,0,0,0,0,0,"$830,556","$860,000",3 yrs,ELC
+"Wagner, Fabian",WPG,C,Left,21,0,0,0,0,0,"$830,556","$860,000",3 yrs,ELC
+"Mast, Ryan",CHI,RD,Right,22,0,0,0,0,0,"$830,556","$775,000",3 yrs,ELC
+"Hayes, Avery",PIT,RW,Right,23,0,0,0,0,0,"$830,000","$830,000",2 yrs,ELC
+"Gustafson, Jordan",VGK,C,Left,21,0,0,0,0,0,"$830,000","$857,500",3 yrs,ELC
+"Ciona, Lucas",CGY,LW,Left,23,0,0,0,0,0,"$830,000","$775,000",3 yrs,ELC
+"Hinds, Tyson",ANA,LD,Left,22,0,0,0,0,0,"$829,444","$775,000",3 yrs,ELC
+"Parsons, Jackson",OTT,G,Left,21,0,0,0,0,0,"$829,167","$825,000",3 yrs,ELC
+"Clattenburg, Connor",EDM,C,Left,20,1,0,1,0.2,0,"$828,333","$855,000",3 yrs,ELC
+"St. Martin, Hunter",FLA,LW,Left,20,0,0,0,0,0,"$828,333","$855,000",3 yrs,ELC
+"Brabenec, Jakub",VGK,C,Left,22,0,0,0,0,0,"$828,333","$775,000",3 yrs,ELC
+"Davies, Josh",FLA,LW,Left,21,0,0,0,0,0,"$828,333","$855,000",3 yrs,ELC
+"Wanner, Maximus",BOS,RD,Right,22,0,0,0,0,0,"$828,333","$775,000",3 yrs,ELC
+"Winterton, Ryan",SEA,"RW, LW, C",Right,22,3,7,10,0.24,0,"$828,333","$775,000",3 yrs,ELC
+"Booth, Angus",LAK,LD,Left,21,0,0,0,0,0,"$826,667","$852,500",3 yrs,ELC
+"Melanson, Jacob",SEA,RW,Right,22,1,3,4,0.27,0,"$826,111","$775,000",3 yrs,ELC
+"Webber, Cade",TOR,LD,Left,25,0,0,0,0,0,"$825,000","$775,000",2 yrs,Std (2-way)
+"Schwindt, Cole",FLA,"C, RW",Right,24,2,0,2,0.2,0,"$825,000","$825,000",1 yrs,Std (Ext)
+"Dach, Colton",CHI,"RW, LW, C",Left,23,3,5,8,0.18,0,"$825,000","$832,500",3 yrs,ELC
+"Hunt, Dryden",CGY,LW,Left,30,0,0,0,0,0,"$825,000","$825,000",2 yrs,Std (2-way)
+"Comrie, Eric",WPG,G,Left,30,0,0,0,0,0.884,"$825,000","$850,000",2 yrs,Std (2-way)
+"Arcuri, Francesco",DAL,C,Left,22,0,0,0,0,0,"$825,000","$775,000",3 yrs,ELC
+"Biakabutuka, Jeremie",ANA,RD,Right,23,0,0,0,0,0,"$825,000","$825,000",3 yrs,ELC
+"Harris, Jordan",BOS,"RD, LD",Left,25,1,1,2,0.4,0,"$825,000","$825,000",1 yrs,Std
+"Robidas, Justin",CAR,C,Right,22,0,1,1,0.5,0,"$825,000","$825,000",3 yrs,ELC
+"Sourdif, Justin",WSH,RW,Right,23,9,10,19,0.42,0,"$825,000","$800,000",2 yrs,Std (Ext)
+"Korczak, Kaedan",VGK,RD,Right,24,3,8,11,0.25,0,"$825,000","$825,000",2 yrs,Std
+"Kudryavtsev, Kirill",VAN,"RD, LD",Left,21,0,0,0,0,0,"$825,000","$850,000",3 yrs,ELC
+"Warren, Marshall",NYI,LD,Left,24,0,3,3,0.38,0,"$825,000","$825,000",2 yrs,ELC
+"Cousins, Nick",OTT,"LW, C",Left,32,6,4,10,0.23,0,"$825,000","$825,000",1 yrs,Std (Ext)
+"Aman, Nils",VAN,"RW, C",Left,25,0,0,0,0,0,"$825,000","$875,000",2 yrs,Std (2-way)
+"Allan, Nolan",SJS,"LD, RD",Left,22,0,0,0,0,0,"$825,000","$832,500",3 yrs,ELC
+"Back, Oskar",DAL,"RW, LW, C",Left,25,3,4,7,0.19,0,"$825,000","$800,000",2 yrs,Std (2-way)
+"Kelly, Parker",COL,"C, LW",Left,26,8,8,16,0.36,0,"$825,000","$825,000",2 yrs,Std
+"Pastujov, Sasha",ANA,RW,Left,22,0,0,0,0,0,"$825,000","$832,500",3 yrs,ELC
+"Stastney, Spencer",EDM,"LD, RD",Left,26,1,8,9,0.3,0,"$825,000","$825,000",2 yrs,Std (2-way)
+"Svozil, Stanislav",CBJ,LD,Left,22,0,0,0,0,0,"$825,000","$832,500",3 yrs,ELC
+"Young, Ty",VAN,G,Left,21,0,0,0,0,0,"$825,000","$850,000",3 yrs,ELC
+"Ostapchuk, Zack",SJS,"C, RW",Left,22,2,1,3,0.13,0,"$825,000","$832,500",3 yrs,ELC
+"Tikkanen, Henrik",NYI,G,Left,25,0,0,0,0,0,"$823,750","$823,750",2 yrs,ELC
+"Larson, Joey",NYI,RW,Right,24,0,0,0,0,0,"$823,750","$823,750",1 yrs,ELC
+"Stonehouse, Brady",EDM,RW,Left,21,0,0,0,0,0,"$821,667","$845,000",3 yrs,ELC
+"Finnie, Emmitt",DET,C,Left,20,9,10,19,0.4,0,"$821,667","$845,000",3 yrs,ELC
+"Hemmerling, Ben",VGK,RW,Right,21,0,0,0,0,0,"$821,111","$842,500",3 yrs,ELC
+"Mercer, Riley",MIN,G,Left,21,0,0,0,0,0,"$819,167","$815,000",3 yrs,ELC
+"Minten, Fraser",BOS,C,Left,21,10,10,20,0.43,0,"$816,667","$787,500",3 yrs,ELC
+"Ziemmer, Koehn",LAK,RW,Right,21,0,0,0,0,0,"$816,667","$875,000",3 yrs,ELC
+"Suzdalev, Alexander",WSH,LW,Left,21,0,0,0,0,0,"$815,000","$775,000",3 yrs,ELC
+"Odelius, Calle",NYI,LD,Left,21,0,0,0,0,0,"$815,000","$775,000",3 yrs,ELC
+"Salomonsson, Elias",WPG,RD,Right,21,0,0,0,0,0,"$815,000","$775,000",3 yrs,ELC
+"Persson, Ludwig",WSH,LW,Left,22,0,0,0,0,0,"$815,000","$775,000",3 yrs,ELC
+"Grushnikov, Artem",CGY,LD,Left,22,0,0,0,0,0,"$814,167","$800,000",3 yrs,ELC
+"Stankoven, Logan",CAR,"RW, C",Right,22,10,12,22,0.48,0,"$814,167","$800,000",3 yrs,ELC
+"Iorio, Vincent",SJS,RD,Right,23,0,3,3,0.15,0,"$814,167","$800,000",3 yrs,ELC
+"Tuomisto, Antti",DET,RD,Right,24,0,0,0,0,0,"$813,750","$813,750",1 yrs,Std (2-way)
+"Gunler, Noel",CAR,RW,Right,24,0,0,0,0,0,"$813,750","$813,750",1 yrs,Std (2-way)
+"Seeley, Ronan",CAR,LD,Left,23,0,0,0,0,0,"$813,750","$813,750",1 yrs,Std (2-way)
+"Groulx, Bo",TOR,C,Left,25,0,0,0,0,0,"$812,500","$775,000",2 yrs,Std
+"Crotty, Cameron",OTT,RD,Right,26,0,0,0,0,0,"$812,500","$775,000",2 yrs,Std
+"Hebig, Cameron",UTA,C,Right,28,0,0,0,0,0,"$812,500","$775,000",2 yrs,Std (2-way)
+"Reinhardt, Cole",VGK,"LW, RW",Left,25,1,3,4,0.14,0,"$812,500","$775,000",2 yrs,Std
+"Mermis, Dakota",TOR,"LD, RD",Left,32,1,0,1,0.09,0,"$812,500","$775,000",2 yrs,Std (Ext)
+"Levi, Devon",BUF,G,Left,24,0,0,0,0,0,"$812,500","$775,000",2 yrs,Std (2-way)
+"Phillips, Isaak",WPG,"LD, RD",Left,24,0,0,0,0,0,"$812,500","$775,000",2 yrs,Std (2-way)
+"Greaves, Jet",CBJ,G,Left,24,0,0,0,0,0.908,"$812,500","$825,000",2 yrs,Std (2-way)
+"DiPietro, Michael",BOS,G,Left,26,0,0,0,0,0,"$812,500","$775,000",2 yrs,Std (Ext)
+"Pezzetta, Michael",TOR,LW,Left,27,0,0,0,0,0,"$812,500","$775,000",2 yrs,Std
+"Daws, Nico",NJD,G,Left,25,0,0,0,0,0.968,"$812,500","$850,000",2 yrs,Std (2-way)
+"Ford, Parker",WPG,"RW, C",Right,25,0,1,1,0.09,0,"$812,500","$775,000",2 yrs,Std (2-way)
+"Washe, Tim",ANA,C,Left,24,0,0,0,0,0,"$812,500","$775,000",2 yrs,Std (2-way)
+"Kuznetsov, Yan",CGY,"RD, LD",Left,23,3,5,8,0.26,0,"$812,500","$775,000",2 yrs,Std (2-way)
+"Sykora, Adam",NYR,LW,Left,21,0,0,0,0,0,"$806,667","$775,000",3 yrs,ELC
+"Pieniniemi, Emil",PIT,LD,Left,20,0,0,0,0,0,"$806,667","$870,000",3 yrs,ELC
+"Lind, Kalan",NSH,LW,Left,20,0,0,0,0,0,"$806,667","$870,000",3 yrs,ELC
+"Prishchepov, Nikita",COL,"LW, C",Left,21,0,0,0,0,0,"$806,667","$805,000",3 yrs,ELC
+"Mynio, Sawyer",VAN,LD,Left,20,0,0,0,0,0,"$806,667","$870,000",3 yrs,ELC
+"Heimosalmi, Aleksi",CAR,RD,Right,22,0,0,0,0,0,"$805,833","$775,000",3 yrs,ELC
+"Schmidt, Roman",PHI,RD,Right,22,0,0,0,0,0,"$805,833","$775,000",3 yrs,ELC
+"Helenius, Samuel",LAK,C,Left,23,1,0,1,0.06,0,"$805,833","$775,000",3 yrs,ELC
+"Koivunen, Ville",PIT,"LW, RW",Left,22,2,3,5,0.19,0,"$805,833","$775,000",3 yrs,ELC
+"Toure, Djibril",OTT,RD,Right,22,0,0,0,0,0,"$805,000","$810,000",3 yrs,ELC
+"Zhilkin, Danil",WPG,C,Left,22,0,0,0,0,0,"$803,333","$775,000",3 yrs,ELC
+"Unger Sorum, Felix",CAR,RW,Right,20,0,0,0,0,0,"$803,333","$860,000",3 yrs,ELC
+"Petrov, Matvey",EDM,LW,Right,22,0,0,0,0,0,"$803,333","$775,000",3 yrs,ELC
+"Sapovaliv, Matyas",VGK,C,Left,21,0,0,0,0,0,"$803,333","$775,000",3 yrs,ELC
+"Hamara, Tomas",OTT,LD,Left,21,0,0,0,0,0,"$803,333","$775,000",3 yrs,ELC
+"Gaudet, Marc-Andre",STL,LD,Left,22,0,0,0,0,0,"$802,500","$775,000",3 yrs,ELC
+"Matier, Jack",NSH,RD,Right,22,0,0,0,0,0,"$801,667","$775,000",3 yrs,ELC
+"Cataford, Mathieu",VGK,C,Right,20,0,0,0,0,0,"$801,667","$855,000",3 yrs,ELC
+"Kressler, Braeden",TOR,C,Right,23,0,0,0,0,0,"$800,556","$775,000",3 yrs,ELC
+"Gleason, Ben",MIN,LD,Left,27,0,0,0,0,0,"$800,000","$800,000",1 yrs,Std (2-way)
+"Smith, Brendan",CBJ,"LD, RD",Left,36,0,2,2,0.13,0,"$800,000","$800,000",1 yrs,Std (2-way)
+"McIlrath, Dylan",WSH,RD,Right,33,0,0,0,0,0,"$800,000","$800,000",2 yrs,Std (Ext)
+"Afanasyev, Egor",SJS,LW,Left,24,0,0,0,0,0,"$800,000","$800,000",1 yrs,Std (2-way)
+"Lilleberg, Emil",TBL,LD,Left,24,2,4,6,0.19,0,"$800,000","$800,000",2 yrs,Std (Ext)
+"McKown, Hunter",CBJ,C,Right,23,0,0,0,0,0,"$800,000","$800,000",1 yrs,Std (2-way)
+"Rathbone, Jack",BUF,LD,Left,26,0,0,0,0,0,"$800,000","$800,000",2 yrs,Std (2-way)
+"Thompson, Jack",SJS,RD,Right,23,0,0,0,0,0,"$800,000","$800,000",1 yrs,Std (2-way)
+"Megna, Jaycob",VGK,"RD, LD",Left,33,0,0,0,0,0,"$800,000","$800,000",2 yrs,Std
+"Anderson, Joey",CHI,RW,Right,27,0,0,0,0,0,"$800,000","$800,000",2 yrs,Std
+"Avon, Jon-Randall",SEA,C,Left,22,0,0,0,0,0,"$800,000","$775,000",3 yrs,ELC
+"Lammikko, Juho",NJD,C,Left,29,0,2,2,0.09,0,"$800,000","$800,000",1 yrs,Std
+"Carlsson, Lucas",SJS,"LD, RD",Left,28,0,0,0,0,0,"$800,000","$800,000",2 yrs,Std (2-way)
+"Johansson, Marcus",MIN,"LW, RW",Left,35,12,21,33,0.73,0,"$800,000","$800,000",1 yrs,Std (Ext)
+"Jankowski, Mark",CAR,"LW, C",Left,31,3,4,7,0.21,0,"$800,000","$825,000",2 yrs,Std (2-way)
+"Kessel, Matthew",STL,RD,Right,25,2,1,3,0.15,0,"$800,000","$800,000",2 yrs,Std (Ext)
+"Chaffee, Mitchell",TBL,RW,Right,27,0,0,0,0,0,"$800,000","$800,000",2 yrs,Std (Ext)
+"DeSimone, Nick",UTA,RD,Right,31,2,2,4,0.19,0,"$800,000","$800,000",1 yrs,Std (Ext)
+"Chadwick, Noah",TOR,LD,Left,20,0,0,0,0,0,"$800,000","$850,000",3 yrs,ELC
+"Eklind, Oscar",PHI,LW,Left,27,0,0,0,0,0,"$800,000","$800,000",1 yrs,Std (Ext)
+"Abols, Rodrigo",PHI,"C, LW",Left,30,2,7,9,0.23,0,"$800,000","$800,000",1 yrs,Std (Ext)
+"Heinola, Ville",WPG,"LD, RD",Left,24,0,0,0,0,0,"$800,000","$800,000",2 yrs,Std (2-way)
+"Schwindt, Kai",FLA,LW,Left,22,0,0,0,0,0,"$798,333","$775,000",3 yrs,ELC
+"Donovan, Jorian",OTT,LD,Left,21,0,0,0,0,0,"$796,667","$775,000",3 yrs,ELC
+"Thornton, Anson",UTA,G,Right,22,0,0,0,0,0,"$795,556","$775,000",3 yrs,ELC
+"Kuzmin, Dmitry",CHI,LD,Left,22,0,0,0,0,0,"$795,556","$775,000",3 yrs,ELC
+"Carriere, Gabriel",SJS,G,Left,25,0,0,0,0,0,"$795,000","$795,000",1 yrs,ELC
+"Marek, Bradley",MIN,LW,Left,25,0,0,0,0,0,"$790,000","$790,000",1 yrs,ELC
+"Cavallin, Luke",BOS,G,Right,24,0,0,0,0,0,"$790,000","$790,000",1 yrs,ELC
+"Ginning, Adam",PHI,"RD, LD",Left,26,0,0,0,0,0,"$787,500","$800,000",2 yrs,Std (2-way)
+"Grans, Helge",PHI,RD,Right,23,0,0,0,0,0,"$787,500","$775,000",2 yrs,Std (2-way)
+"Harkins, Jansen",ANA,"RW, C, LW",Left,28,3,0,3,0.14,0,"$787,500","$800,000",2 yrs,Std (2-way)
+"Brodzinski, Jonny",NYR,"RW, C, LW",Right,32,4,5,9,0.28,0,"$787,500","$800,000",2 yrs,Std (2-way)
+"Nesterenko, Nikita",ANA,"LW, RW, C",Left,24,1,8,9,0.32,0,"$787,500","$775,000",2 yrs,Std (Ext)
+"Stecher, Troy",TOR,RD,Right,31,0,0,0,0,0,"$787,500","$800,000",2 yrs,Std (2-way)
+"Lalonde, Nolan",CBJ,G,Left,21,0,0,0,0,0,"$785,556","$775,000",3 yrs,ELC
+"Portillo, Erik",LAK,G,Left,25,0,0,0,0,0,"$783,333","$775,000",3 yrs,Std (2-way)
+"Weinstein, Saige",COL,LD,Left,20,0,0,0,0,0,"$783,333","$800,000",3 yrs,ELC
+"Raty, Aatu",VAN,C,Left,23,3,9,12,0.32,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"Beckman, Adam",NYI,LW,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Erne, Adam",DAL,LW,Left,30,3,1,4,0.21,0,"$775,000","$775,000",1 yrs,Std
+"Wilsby, Adam",NSH,LD,Left,25,1,5,6,0.17,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Thomas, Akil",STL,"RW, LW, C",Right,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Regula, Alec",EDM,RD,Right,25,0,3,3,0.11,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Barré-Boulet, Alex",COL,C,Left,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Belzile, Alex",MTL,RW,Right,34,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Turcotte, Alex",LAK,"LW, RW, C",Left,24,3,7,10,0.23,0,"$775,000","$775,000",3 yrs,Std (2-way)
+"Alexeyev, Alexander",PIT,"LD, RD",Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Petrovic, Alexander",DAL,RD,Right,33,2,7,9,0.21,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Miftakhov, Amir",CAR,G,Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Lee, Andre",LAK,"LW, RW",Left,25,1,0,1,0.25,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Englund, Andreas",NSH,"RD, LD",Left,29,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Agozzino, Andrew",UTA,LW,Left,35,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Crookshank, Angus",NJD,"LW, C",Left,26,1,0,1,0.13,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Richard, Anthony",PHI,"LW, C",Left,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Blidh, Anton",NYR,LW,Left,30,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Stranges, Antonio",DAL,LW,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Bains, Arshdeep",VAN,LW,Left,25,1,4,5,0.19,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Kaliyev, Arthur",OTT,RW,Left,24,0,1,1,0.5,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Watson, Austin",DET,LW,Right,34,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Jones, Ben",MIN,"RW, C",Left,26,1,0,1,0.05,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Kraws, Ben",DAL,G,Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"McCartney, Ben",UTA,LW,Left,24,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Meyers, Ben",SEA,C,Left,27,4,4,8,0.31,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Sweezey, Billy",BOS,RD,Right,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Trineyev, Bogdan",WSH,RW,Right,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Imama, Bokondji",PIT,"LW, RW",Left,29,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Katchouk, Boris",MIN,LW,Left,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Bussi, Brandon",CAR,G,Right,27,0,1,0,0,0.904,"$775,000","$775,000",1 yrs,Std (2-way)
+"Halverson, Brandon",TBL,G,Left,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Scanlin, Brandon",NYR,LD,Left,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Brisson, Brendan",NYR,"LW, C",Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Gaunce, Brendan",CBJ,C,Left,31,2,3,5,0.24,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Leason, Brett",WSH,RW,Right,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Halonen, Brian",NJD,LW,Right,27,1,0,1,0.11,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Petersen, Cal",MIN,G,Right,31,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Addison, Calen",NJD,"RD, LD",Right,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Clang, Calle",ANA,G,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Rosen, Calle",STL,"RD, LD",Left,31,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Dineen, Cam",EDM,LD,Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Hughes, Cameron",DAL,C,Left,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Meyer, Carson",BUF,RW,Right,28,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Fitzgerald, Casey",NYR,RD,Right,28,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Primeau, Cayden",CAR,G,Left,26,0,0,0,0,0.838,"$775,000","$775,000",1 yrs,Std (Ext)
+Charle-Édouard D'Astous,TBL,LD,Left,27,3,13,16,0.43,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Bishop, Clark",CGY,"C, RW",Left,29,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Stevenson, Clay",WSH,G,Left,26,0,0,0,0,0,"$775,000","$775,000",3 yrs,Std (2-way)
+"Clayton, Cole",SJS,RD,Right,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Guttman, Cole",LAK,C,Right,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"McWard, Cole",NYI,RD,Right,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Blackwell, Colin",DAL,"C, RW, LW",Right,32,2,5,7,0.17,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"White, Colin",SJS,C,Right,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Ellis, Colten",BUF,G,Left,25,0,1,0,0,0.9,"$775,000","$775,000",2 yrs,Std (2-way)
+"White, Colton",NJD,LD,Left,28,0,4,4,0.17,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Mackey, Connor",NYR,LD,Left,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Sheary, Conor",NYR,LW,Left,33,1,8,9,0.24,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Schueneman, Corey",WSH,"LD, RD",Left,30,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Douglas, Curtis",TBL,C,Left,25,0,2,2,0.07,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Lazar, Curtis",EDM,C,Right,30,3,0,3,0.13,0,"$775,000","$775,000",1 yrs,Std
+"Hunt, Daemon",MIN,"LD, RD",Left,23,0,3,3,0.2,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Gushchin, Danil",COL,"RW, LW",Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Carlile, Declan",TBL,LD,Left,25,1,2,3,0.13,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Cholowski, Dennis",NJD,"LD, RD",Left,27,0,1,1,0.07,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Pouliot, Derrick",NYR,"LD, RD",Left,31,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Cooley, Devin",CGY,G,Left,28,0,0,0,0,0.918,"$775,000","$775,000",2 yrs,Std (2-way)
+"Fensore, Domenick",CAR,"RD, LD",Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Shine, Dominik",DET,RW,Right,32,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Sebrango, Donovan",FLA,LD,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Coghlan, Dylan",VGK,"RD, LD",Right,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Garand, Dylan",NYR,G,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Mayo, Dysin",CBJ,RD,Right,29,0,1,1,0.5,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Tralmaks, Eduards",DET,RW,Left,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Bear, Ethan",NYI,RD,Right,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Frank, Ethen",WSH,"LW, RW, C",Right,27,8,8,16,0.46,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Hallander, Filip",PIT,C,Left,25,1,3,4,0.31,0,"$775,000","$775,000",2 yrs,ELC
+"Larsson, Filip",PIT,G,Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Bjorklund, Garin",WSH,G,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Pilon, Garrett",OTT,C,Right,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Bayreuther, Gavin",CAR,LD,Left,31,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Romanov, Georgi",STL,G,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Merkulov, Georgii",BOS,"LW, C",Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Smith, Givani",CAR,"RW, LW",Left,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Gawdin, Glenn",LAK,C,Right,28,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Clarke, Graeme",WSH,RW,Right,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Brisebois, Guillaume",VAN,"LD, RD",Left,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Hodgson, Hayden",OTT,RW,Right,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Rybinski, Henrik",WSH,RW,Right,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Fasching, Hudson",CBJ,RW,Right,30,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"McGing, Hugh",STL,LW,Left,27,1,1,2,0.67,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Shepard, Hunter",OTT,G,Left,30,0,0,0,0,0.833,"$775,000","$775,000",1 yrs,Std (2-way)
+"Skinner, Hunter",STL,RD,Right,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Mitchell, Ian",DET,RD,Right,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Solovyov, Ilya",COL,"LD, RD",Left,25,1,2,3,0.21,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Poulter, Isaac",WPG,G,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Ahcan, Jack",COL,"RD, LD",Left,28,0,1,1,0.17,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Finley, Jack",TBL,C,Right,23,2,1,3,0.23,0,"$775,000","$775,000",3 yrs,Std (2-way)
+"St. Ivany, Jack",PIT,RD,Right,26,0,3,3,0.27,0,"$775,000","$775,000",3 yrs,Std (2-way)
+"Studnicka, Jack",FLA,C,Right,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Lucchini, Jacob",NSH,C,Left,30,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"MacDonald, Jacob",COL,"RD, LD",Left,32,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Moverare, Jacob",LAK,LD,Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"Leschyshyn, Jake",BUF,C,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Pelletier, Jakob",TBL,LW,Left,24,0,0,0,0,0,"$775,000","$775,000",3 yrs,Std (2-way)
+"Skarek, Jakub",SJS,G,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Hamblin, James",EDM,LW,Left,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Jenik, Jan",OTT,C,Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Mysak, Jan",ANA,C,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Anderson-Dolan, Jaret",WPG,"LW, RW, C",Left,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Polin, Jason",COL,RW,Right,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Stauber, Jaxson",UTA,G,Left,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Malott, Jeff",LAK,LW,Left,29,3,1,4,0.14,0,"$775,000","$775,000",2 yrs,Std
+"Petry, Jeff",FLA,RD,Right,38,0,8,8,0.19,0,"$775,000","$775,000",1 yrs,Std
+"Viel, Jeffrey",BOS,LW,Left,28,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Poirier, Jeremie",CGY,LD,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Woo, Jett",VAN,RD,Right,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Huntington, Jimmy",SJS,C,Left,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Schuldt, Jimmy",VAN,LD,Left,30,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Patera, Jiri",VAN,G,Left,26,0,0,0,0,0.825,"$775,000","$775,000",2 yrs,Std (2-way)
+"Hicketts, Joe",LAK,LD,Left,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Farinacci, John",BOS,C,Right,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Hayden, John",SEA,"C, RW",Right,30,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"Leonard, John",DET,LW,Left,27,2,2,4,0.44,0,"$775,000","$775,000",1 yrs,Std
+"Gadjovich, Jonah",FLA,"LW, RW",Left,27,0,3,3,0.3,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"Rondbjerg, Jonas",VGK,"LW, RW",Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Aspirot, Jonathan",BOS,LD,Left,26,2,1,3,0.12,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Gruden, Jonathan",NJD,LW,Left,25,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Koppanen, Joona",PIT,"LW, C",Left,27,0,1,1,0.1,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Oesterle, Jordan",NSH,"LD, RD",Left,33,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"LaBate, Joseph",VAN,"RW, C",Left,32,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Dunne, Josh",BUF,C,Left,27,1,3,4,0.14,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Slavin, Josiah",CAR,LW,Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Jaaska, Juha",CAR,LW,Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Gauthier, Julien",NYI,RW,Right,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Dowling, Justin",NYR,C,Left,35,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"Yamamoto, Kailer",UTA,RW,Right,27,4,5,9,0.32,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Clague, Kale",WPG,"LD, RD",Left,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Middleton, Keaton",COL,"LD, RD",Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Connauton, Kevin",UTA,"LD, RD",Left,35,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Gravel, Kevin",NSH,"RD, LD",Left,33,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Rooney, Kevin",UTA,C,Left,32,1,0,1,1,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Lind, Kole",DAL,RW,Right,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Capobianco, Kyle",DAL,LD,Left,28,2,3,5,0.23,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"MacLean, Kyle",NYI,"C, LW",Left,26,1,2,3,0.1,0,"$775,000","$775,000",3 yrs,Std (Ext)
+"Pederson, Lane",PHI,C,Right,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Thomson, Lassi",OTT,RD,Right,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Foudy, Liam",NYI,C,Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Karlsson, Linus",VAN,"RW, LW, C",Right,26,10,10,20,0.48,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Brown, Logan",LAK,C,Left,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Belpedio, Louie",WSH,RD,Right,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Condotta, Lucas",MTL,"C, LW",Left,28,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Cormier, Lukas",VGK,"RD, LD",Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Glendening, Luke",NJD,C,Right,36,0,4,4,0.09,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Kunin, Luke",FLA,"RW, C, LW",Right,28,2,1,3,0.09,0,"$775,000","$775,000",1 yrs,Std
+"Entwistle, MacKenzie",FLA,RW,Right,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"MacEachern, Mackenzie",VAN,LW,Left,31,1,3,4,0.5,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Samoskevich, Mackie",FLA,RW,Right,23,4,14,18,0.42,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Sogaard, Mads",OTT,G,Left,25,0,0,0,0,0.688,"$775,000","$775,000",2 yrs,Std (2-way)
+"Del Gaizo, Marc",MTL,LD,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"McLaughlin, Marc",NJD,"RW, C",Right,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Hogberg, Marcus",NYI,G,Left,31,0,0,0,0,0.714,"$775,000","$775,000",2 yrs,Std (2-way)
+"Rifai, Marshall",TOR,"RD, LD",Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"Chromiak, Martin",LAK,RW,Right,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Geertsen, Mason",BUF,LW,Left,30,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Shaw, Mason",WPG,C,Left,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Kiersted, Matt",MIN,"RD, LD",Left,27,0,1,1,0.25,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Luff, Matt",STL,RW,Right,28,1,0,1,0.2,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Murray, Matt",NSH,G,Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Stienburg, Matt",COL,"RW, C",Right,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Tomkins, Matt",EDM,G,Left,31,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Villalta, Matt",UTA,G,Left,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Highmore, Matthew",NYI,"LW, RW, C",Left,29,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Robertson, Matthew",NYR,"RD, LD",Left,24,2,6,8,0.22,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"McCormick, Max",SEA,LW,Left,33,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Sasson, Max",VAN,"C, RW",Left,25,9,2,11,0.26,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Guenette, Maxence",PHI,RD,Right,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Crozier, Maxwell",TBL,RD,Right,25,1,9,10,0.38,0,"$775,000","$775,000",3 yrs,Std (2-way)
+"Callahan, Michael",BOS,"LD, RD",Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Carcone, Michael",UTA,LW,Left,29,8,7,15,0.34,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Milne, Michael",TBL,LW,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Pyyhtia, Mikael",CBJ,LW,Left,24,1,0,1,0.33,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Benning, Mike",FLA,RD,Right,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Hardman, Mike",NJD,LW,Left,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Stephens, Mitchell",SEA,C,Right,28,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Onyebuchi, Montana",UTA,RD,Right,25,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Clurman, Nate",MTL,RD,Right,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Bastian, Nathan",DAL,RW,Right,28,3,0,3,0.14,0,"$775,000","$775,000",1 yrs,Std
+"Legare, Nathan",NJD,RW,Right,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Walker, Nathan",STL,"LW, C",Left,31,4,7,11,0.39,0,"$775,000","$775,000",2 yrs,Std
+"Mutter, Navrin",NSH,LW,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Abruzzese, Nick",TBL,C,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Blankenburg, Nick",NSH,"RD, LD",Right,27,5,13,18,0.51,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Cicek, Nick",CGY,LD,Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Aube-Kubel, Nicolas",MIN,RW,Right,29,0,1,1,0.25,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Alexandrov, Nikita",LAK,C,Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Quapp, Nikita",CAR,G,Left,22,0,0,0,0,0,"$775,000","$775,000",2 yrs,ELC
+"Tolopilo, Nikita",VAN,G,Left,25,0,0,0,0,0.894,"$775,000","$775,000",2 yrs,Std (2-way)
+"Gregor, Noah",FLA,LW,Left,27,1,2,3,0.13,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Philp, Noah",CAR,C,Right,27,2,1,3,0.2,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Foote, Nolan",FLA,LW,Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Lycksell, Olle",OTT,"RW, LW",Left,26,1,1,2,0.29,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Sillinger, Owen",CBJ,C,Left,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Wiesblatt, Ozzy",NSH,RW,Right,23,1,3,4,0.17,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Brown, Patrick",BOS,"RW, C",Right,33,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Giles, Patrick",SJS,"C, RW",Right,26,0,1,1,0.33,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Cotter, Paul",NJD,"LW, RW",Left,26,5,5,10,0.23,0,"$775,000","$775,000",3 yrs,Std (Ext)
+"Regenda, Pavol",SJS,LW,Left,26,6,0,6,0.75,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Copley, Pheonix",LAK,G,Left,33,0,0,0,0,0.893,"$775,000","$775,000",1 yrs,Std
+"Kemp, Philip",PIT,RD,Right,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Di Giuseppe, Phillip",WPG,"LW, RW",Left,32,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Joseph, Pierre-Olivier",VAN,"LD, RD",Left,26,0,2,2,0.13,0,"$775,000","$775,000",1 yrs,Std
+"Harvey-Pinard, Rafael",PIT,LW,Left,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Lavoie, Raphael",VGK,"RW, C",Right,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Poirier, Remi",DAL,G,Left,24,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Stillman, Riley",EDM,LD,Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Tufte, Riley",BOS,LW,Left,27,1,0,1,0.25,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Fabbri, Robby",STL,"RW, LW, C",Left,29,0,3,3,0.33,0,"$775,000","$775,000",1 yrs,Std
+"Jarventie, Roby",EDM,LW,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Attard, Ronnie",COL,RD,Right,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Kerins, Rory",CGY,"RW, C",Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Fanti, Ryan",TBL,G,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Johnson, Ryan",BUF,"RD, LD",Left,24,0,0,0,0,0,"$775,000","$775,000",3 yrs,Std (2-way)
+"Schmelzer, Ryan",NJD,C,Right,32,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Suzuki, Ryan",CAR,C,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Morton, Sam",CGY,C,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Poulin, Sam",EDM,RW,Left,24,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Blais, Sammy",MTL,LW,Left,29,1,2,3,0.38,0,"$775,000","$775,000",1 yrs,Std
+"Bolduc, Samuel",LAK,"LD, RD",Left,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Fagemo, Samuel",WPG,LW,Right,25,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Laberge, Samuel",SJS,LW,Left,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Perunovich, Scott",UTA,"LD, RD",Left,27,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Sabourin, Scott",TBL,RW,Right,33,1,2,3,0.33,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Farrell, Sean",MTL,C,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Aho, Sebastian",PIT,"LD, RD",Left,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std
+"Bowers, Shane",SJS,"RW, C",Left,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Dries, Sheldon",DET,C,Left,31,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Lundmark, Simon",TBL,RD,Right,25,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Brind'Amour, Skyler",CAR,C,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Martin, Spencer",NYR,G,Left,30,0,0,0,0,0.714,"$775,000","$775,000",2 yrs,Std
+"Smallman, Spencer",WSH,RW,Right,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Santini, Steven",TBL,RD,Right,30,0,1,1,0.11,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Tynan, T.J.",COL,"RW, C",Right,33,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Boyko, Talyn",NYR,G,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Laczynski, Tanner",VGK,C,Right,28,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std
+"Ward, Taylor",LAK,RW,Right,27,0,2,2,0.5,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Bordeleau, Thomas",NJD,C,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Bjornfot, Tobias",FLA,"RD, LD",Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Nosek, Tomas",FLA,"C, LW",Left,33,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Boyd, Travis",TOR,"RW, C",Right,32,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Mitchell, Travis",NYI,LD,Left,26,1,0,1,0.11,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Miner, Trent",COL,G,Left,24,0,0,0,0,0.933,"$775,000","$775,000",2 yrs,Std (2-way)
+"Kuntar, Trevor",BUF,C,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Fix-Wolansky, Trey",NYR,RW,Right,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Nielsen, Tristen",COL,C,Left,25,0,1,1,0.25,0,"$775,000","$775,000",2 yrs,Std
+"Felhaber, Tye",COL,LW,Left,27,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Pitlick, Tyler",MIN,C,Right,34,1,0,1,0.04,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Bauer, Tyrel",WPG,RD,Right,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Jost, Tyson",NSH,"RW, C, LW",Left,27,3,4,7,0.2,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Zherenko, Vadim",STL,G,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Puustinen, Valtteri",PIT,RW,Right,26,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"Soderstrom, Victor",BOS,RD,Right,24,0,1,1,0.13,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Lettieri, Vinni",TOR,"RW, C",Right,30,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std
+"Hinostroza, Vinnie",MIN,"RW, LW, C",Right,31,2,5,7,0.21,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Kolyachonok, Vladislav",BOS,"RD, LD",Left,24,1,2,3,0.27,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Duehr, Walker",WPG,"RW, LW",Right,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Cranley, Will",STL,G,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Lagesson, William",DET,"LD, RD",Left,29,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (Ext)
+"Trudeau, William",MTL,LD,Left,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Villeneuve, William",TOR,RD,Right,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Skoog, Wilmer",FLA,C,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+Wojciech Stachowiak,TBL,LW,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,ELC
+"Aamodt, Wyatt",COL,LD,Left,28,0,0,0,0,0,"$775,000","$775,000",2 yrs,Std (2-way)
+"Bongiovanni, Wyatt",OTT,LW,Left,26,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Bourgault, Xavier",OTT,RW,Right,23,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Parent, Xavier",NJD,C,Left,24,0,0,0,0,0,"$775,000","$775,000",1 yrs,ELC
+"Aston-Reese, Zach",CBJ,"LW, RW",Left,31,0,4,4,0.17,0,"$775,000","$775,000",1 yrs,Std (Ext)
+"Metsa, Zach",BUF,RD,Right,27,1,1,2,0.13,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"Sawchenko, Zach",CBJ,G,Left,28,0,0,0,0,0,"$775,000","$775,000",1 yrs,Std (2-way)
+"MacEwen, Zack",NJD,RW,Right,29,0,0,0,0,0,"$775,000","$775,000",3 yrs,Std
+"Kozak, Tyson",BUF,"RW, C, LW",Left,23,2,2,4,0.17,0,"$750,000","$750,000",3 yrs,Std (2-way)
